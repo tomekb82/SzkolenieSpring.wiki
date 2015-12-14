@@ -36,3 +36,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - SVN vs GIT: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
 
 - git stach/unstach - schowek w git
+
+- adnotacja component scan automatycznie dodaje annottion-config
