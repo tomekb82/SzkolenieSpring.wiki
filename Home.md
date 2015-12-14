@@ -48,3 +48,7 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
  `private String city;`
 
 - preferowane dodawanie adnotacji @Autowired w seeterach a nie konstruktorach, bo za dużo zmiennych dodajemy
+
+- dodawanie kolejnych plikow konfiguracyjnych xml w kontekscie przez:
+
+` <import resource="" />`
