@@ -38,3 +38,11 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - git stach/unstach - schowek w git
 
 - adnotacja component scan automatycznie dodaje annottion-config
+
+- dodawanie placeholderow:
+
+<context:property-placeholder location="system.properties"/>
+
+...
+ @Value("${city}")
+ private String city;
