@@ -54,3 +54,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 ` <import resource="" />`
 
 - dodawanie obiektów specjalnych
+
+- jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos
