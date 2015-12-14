@@ -1,5 +1,13 @@
 Welcome to the SzkolenieSpring wiki!
 
+- należy użytwać Springowego REST zamiast Jersey, bo ma wsparcie
+
+- OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów
+
+- Terrakota - umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale traktujemy jako jeden JVM
+ 
+- Apache Hadoop - dobra integracja ze Spring
+
 - WebFlow - modelowanie np. zgłaszenie szkody, brak persystencji, modelowanie flow dla jednego usera, ktory przechodzi cały flow od poczatku do konca
 
 - jBPM - dla systemów WorkFlow, alternatywa dla WebFlow, dane są persystowane, różne role, różny czas wykonania
@@ -9,6 +17,6 @@ Welcome to the SzkolenieSpring wiki!
 - Spring Batch: przetwarzanie danych w trybie wsadowym (ETL), inicjalizowanie danych jakimis danymi z 1 do 2 systemu, dane wyciagane z bazy danych lub pliku (txt, xml),
 możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, txt)
 
-- Spring Integration
+- Spring Integration - umożliwia uproszczone wsparcie, lepiej używać Camel'a
 
 - Spring Worflow - do rozbudowy, Activity lepiej używać
