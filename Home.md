@@ -56,3 +56,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - dodawanie obiektów specjalnych: implementacja BeanPostProcessor() (metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
 
 - jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
+
+- zamykanie kontekstu springa: AbstractApplicationContext, context.registerShutdownHook();
