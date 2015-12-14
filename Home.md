@@ -20,3 +20,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - Spring Integration - umożliwia uproszczone wsparcie, lepiej używać Camel'a
 
 - Spring Worflow - do rozbudowy, Activity lepiej używać
+
+- odchodzi się od obiektów sesyjnych - jest problem z klastrowaniem, replikacją sesji, teraz replikacja sesji to nie jest problem
