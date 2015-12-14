@@ -43,6 +43,6 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 `<context:property-placeholder location="system.properties"/>`
 
-`...`
  `@Value("${city}")`
+
  `private String city;`
