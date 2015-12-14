@@ -22,3 +22,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - Spring Worflow - do rozbudowy, Activity lepiej używać
 
 - odchodzi się od obiektów sesyjnych - jest problem z klastrowaniem, replikacją sesji, teraz replikacja sesji to nie jest problem
+
+- profilowanie, wczesniej przez konfigurcyjne descryptory w xml, ale np. zapis propertiesów w bazie danych, zapisywane w sesji podczas logowania uzytkownika, przeładowywane automatycznie, bez restartu aplikacji
