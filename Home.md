@@ -24,3 +24,7 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - odchodzi się od obiektów sesyjnych - jest problem z klastrowaniem, replikacją sesji, teraz replikacja sesji to nie jest problem
 
 - profilowanie, wczesniej przez konfigurcyjne descryptory w xml, ale np. zapis propertiesów w bazie danych, zapisywane w sesji podczas logowania uzytkownika, przeładowywane automatycznie, bez restartu aplikacji
+
+- projekt: mamy master pom.xml oraz podrzędne
+
+- SVN vs GIT: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
