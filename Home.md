@@ -46,3 +46,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
  `@Value("${city}")`
 
  `private String city;`
+
+- preferowane dodawanie adnotacji @Autowired w seeterach a nie konstruktorach, bo za dużo zmiennych dodajemy
