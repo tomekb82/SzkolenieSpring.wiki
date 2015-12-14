@@ -41,8 +41,8 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - dodawanie placeholderow:
 
-<context:property-placeholder location="system.properties"/>
+`<context:property-placeholder location="system.properties"/>`
 
-...
- @Value("${city}")
- private String city;
+`...`
+ `@Value("${city}")`
+ `private String city;`
