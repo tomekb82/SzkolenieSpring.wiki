@@ -53,6 +53,6 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 ` <import resource="" />`
 
-- dodawanie obiektów specjalnych
+- dodawanie obiektów specjalnych: implementacja BeanPostProcessor();
 
 - jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
