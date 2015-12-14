@@ -28,3 +28,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - projekt: mamy master pom.xml oraz podrzędne
 
 - SVN vs GIT: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
+
+- git stach/unstach - schowek w git
