@@ -58,3 +58,7 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
 
 - zamykanie kontekstu springa: AbstractApplicationContext, context.registerShutdownHook();
+
+- można ustawic w konfiguracji xml jak ma się nazwywaćdomyslna nazwa metody init/destroy - per cały kontekst srpinga/ lub per bean
+
+- konwertery (edytory): extendts PropertyEditorSupport (setAsText(), setValue())
