@@ -1,6 +1,9 @@
 Welcome to the SzkolenieSpring wiki!
 
-- repo: https://github.com/alapierre
+- repo: 
+
+https://github.com/alapierre
+
 https://github.com/alapierre/asseco_2015_12_14
 
 - należy używać Springowego REST zamiast Jersey, bo jest pełne wsparcie
