@@ -1,6 +1,6 @@
 Welcome to the SzkolenieSpring wiki!
 
-- należy użytwać Springowego REST zamiast Jersey, bo ma wsparcie
+- należy używać Springowego REST zamiast Jersey, bo jest pełne wsparcie
 
 - OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
 
