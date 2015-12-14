@@ -52,3 +52,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - dodawanie kolejnych plikow konfiguracyjnych xml w kontekscie przez:
 
 ` <import resource="" />`
+
+- dodawanie obiektów specjalnych
