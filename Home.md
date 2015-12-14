@@ -62,3 +62,5 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - można ustawic w konfiguracji xml jak ma się nazwywaćdomyslna nazwa metody init/destroy - per cały kontekst srpinga/ lub per bean
 
 - konwertery (edytory): extendts PropertyEditorSupport (setAsText(), setValue())
+
+- @Value bierze jako pierwsze, olewa/nadpisuje wartosci z xml/adnotacji
