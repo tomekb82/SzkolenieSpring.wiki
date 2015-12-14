@@ -1,5 +1,8 @@
 Welcome to the SzkolenieSpring wiki!
 
+- repo: https://github.com/alapierre
+https://github.com/alapierre/asseco_2015_12_14
+
 - należy używać Springowego REST zamiast Jersey, bo jest pełne wsparcie
 
 - OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
