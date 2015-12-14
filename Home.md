@@ -2,7 +2,7 @@ Welcome to the SzkolenieSpring wiki!
 
 - należy użytwać Springowego REST zamiast Jersey, bo ma wsparcie
 
-- OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów
+- OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
 
 - Terrakota - umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale traktujemy jako jeden JVM
  
