@@ -55,4 +55,4 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - dodawanie obiektów specjalnych
 
-- jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos
+- jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
