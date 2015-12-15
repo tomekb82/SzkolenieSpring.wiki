@@ -1,4 +1,6 @@
-Welcome to the SzkolenieSpring wiki!
+Szkolenie Spring
+
+# Dzień 1
 
 - repo: 
 
@@ -64,3 +66,6 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 - konwertery (edytory): extendts PropertyEditorSupport (setAsText(), setValue())
 
 - @Value bierze jako pierwsze, olewa/nadpisuje wartosci z xml/adnotacji
+
+
+# Dzień 2
