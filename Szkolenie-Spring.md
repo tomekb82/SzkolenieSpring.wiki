@@ -1,12 +1,14 @@
-Szkolenie Spring
+# Szkolenie Spring
 
-# Dzień 1 - Spring4 podstawy (DI/IoC)
+Repo: 
 
-- repo: 
+    `https://github.com/alapierre`
 
-https://github.com/alapierre
+    `https://github.com/alapierre/asseco_2015_12_14`
 
-https://github.com/alapierre/asseco_2015_12_14
+## Dzień 1 - Spring4 podstawy (DI/IoC)
+
+- źródła : branch '_**lab01**_'
 
 - należy używać Springowego **REST** zamiast Jersey, bo jest pełne wsparcie
 
@@ -69,7 +71,9 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 ***
 
-# Dzień 2 - JPA
+## Dzień 2 - JPA
+
+- źródła : branch '_**lab02**_'
 
 - python: 
 
@@ -175,13 +179,13 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 ***
 
-# Dzień 3 
+## Dzień 3 
 
 ***
 
-# Dzień 4 
+## Dzień 4 
 
 ***
 
-# Dzień 5 
+## Dzień 5 
 
