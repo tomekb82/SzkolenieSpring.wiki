@@ -1,6 +1,6 @@
 Szkolenie Spring
 
-# Dzień 1
+# Dzień 1 - Spring4 podstawy (DI/IoC)
 
 - repo: 
 
@@ -8,24 +8,24 @@ https://github.com/alapierre
 
 https://github.com/alapierre/asseco_2015_12_14
 
-- należy używać Springowego REST zamiast Jersey, bo jest pełne wsparcie
+- należy używać Springowego **REST **zamiast Jersey, bo jest pełne wsparcie
 
-- OAuth - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
+- **OAuth **- narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
 
-- Terrakota - umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale traktujemy jako jeden JVM
+- **Terrakota **- umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale traktujemy jako jeden JVM
  
 - Apache Hadoop - dobra integracja ze Spring
 
-- WebFlow - modelowanie np. zgłaszenie szkody, brak persystencji, modelowanie flow dla jednego usera, ktory przechodzi cały flow od poczatku do konca
+- **WebFlow **- modelowanie np. zgłaszenie szkody, brak persystencji, modelowanie flow dla jednego usera, ktory przechodzi cały flow od poczatku do konca
 
-- jBPM - dla systemów WorkFlow, alternatywa dla WebFlow, dane są persystowane, różne role, różny czas wykonania
+- **jBPM **- dla systemów WorkFlow, alternatywa dla WebFlow, dane są persystowane, różne role, różny czas wykonania
 
 - usługi: contract first(zaczynamy od xmli, lepsze podejscie), service first
 
-- Spring Batch: przetwarzanie danych w trybie wsadowym (ETL), inicjalizowanie danych jakimis danymi z 1 do 2 systemu, dane wyciagane z bazy danych lub pliku (txt, xml),
+- **Spring Batch**: przetwarzanie danych w trybie wsadowym (ETL), inicjalizowanie danych jakimis danymi z 1 do 2 systemu, dane wyciagane z bazy danych lub pliku (txt, xml),
 możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, txt)
 
-- Spring Integration - umożliwia uproszczone wsparcie, lepiej używać Camel'a
+- **Spring Integration** - umożliwia uproszczone wsparcie, lepiej używać Camel'a
 
 - Spring Worflow - do rozbudowy, Activity lepiej używać
 
@@ -37,7 +37,7 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - SVN vs GIT: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
 
-- git stach/unstach - schowek w git
+- **git **stach/unstach - schowek w git
 
 - adnotacja component scan automatycznie dodaje annottion-config
 
@@ -55,20 +55,20 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 ` <import resource="" />`
 
-- dodawanie obiektów specjalnych: implementacja BeanPostProcessor() (metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
+- dodawanie obiektów specjalnych: implementacja **BeanPostProcessor**() (metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
 
-- jvisualvm - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
+- **jvisualvm **- narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
 
 - zamykanie kontekstu springa: AbstractApplicationContext, context.registerShutdownHook();
 
 - można ustawic w konfiguracji xml jak ma się nazwywaćdomyslna nazwa metody init/destroy - per cały kontekst srpinga/ lub per bean
 
-- konwertery (edytory): extendts PropertyEditorSupport (setAsText(), setValue())
+- konwertery (edytory): extendts **PropertyEditorSupport **(setAsText(), setValue())
 
-- @Value bierze jako pierwsze, olewa/nadpisuje wartosci z xml/adnotacji
+- **@Value** bierze jako pierwsze, olewa/nadpisuje wartosci z xml/adnotacji
 
 
-# Dzień 2
+# Dzień 2 - JPA
 
 - python: 
 
@@ -76,8 +76,24 @@ http://workshop-python.readthedocs.org/en/latest/
 
 http://www.infoq.com/presentations/dynamic-static-typing
 
+- jeżeli ze schemy (plik konfiguracyjny xml) usuniemy końcówkę z wersja, będzie korzystał z najnowszej
 
+- dla plikow property nadajemy nazwy zgodnie z nazwami modułów , jeżeli odwołujemy się przez classpath, aby nie bylo nadpisywania/korzystania ze zlych plikow
 
+- emmbedded data source - do testow, staruje wraz z uruchomieniem aplikacji
 
+- definicja **Spring Data**
 
+`<jpa:repositories base-package="pl.sages.spring.lab.dao"/>`
+
+- zalecana definicja Entity Managera - cała definicja w kontekście Springa, bez tworzenia pliku persistence.xml,
+Spring tworzy ten plik w locie
+
+- nie ustawiac typu bazy danych w **Entity Managerze** - konsola JPA w Idea ma z tym problemy
+
+- bazy embedded: **Derby **(działa też w inny trybach: server, pełni funkcjonalna), **H2**(polecana, pozwala na wyszikwanie pełnotekstowe), **HSQL **(ma journale - trzyma informacje w pamieci, bezpieczne, baza przy zamykaniu moze zapisywac dane w journalu, dane pliku trafiaja to pliku *.sql i dane moga byc wykorzystywane jako dane wsadowe)  
+
+- polecany PostgreSQL od MySQL
+
+- **ElasticSearch** - zaimplementowan skomplikowane algorytmy porównywania znaków,
 
