@@ -166,7 +166,12 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - persist() - dostajemy id od razu, merge() działa inaczej, id dostaniemy dopiero po zakomitowaniu transakcji
 
-- dodajemy w lo4j.properties '_log4j.logger.org.hibernate.type=TRACE_' - wyswietla wartosci argumentow zapytan SQL z Hibernate
+- dodajemy w log4j.properties '_log4j.logger.org.hibernate.type=TRACE_' - wyswietla wartosci argumentow zapytan SQL z Hibernate
+
+- projekt 'https://github.com/alapierre/hibernate-forms' - przykład dla złożonych kluczy
+
+
+
 
 ***
 
