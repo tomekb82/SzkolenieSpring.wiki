@@ -139,7 +139,12 @@ Spring tworzy ten plik w locie
 
 - stosujmy ORM, aktualnie rzadko ORM powoduje problemy, który nie dałoby się rozwiazać (napisanie query w inny sposób, second level cache, zmiana modelu - adnotacje)
 
-- 
+- zapytania JPA: JPQL JPA Query Language, Criteria API, SQL (Nativie SQL, specyficzne funkcje nieimplementowane w JPQL, można czasami sporo przyspieszyc np.pobranie dwóch kolumn, nie wszystkich z tabeli - można oczywiście użyć tutaj JPQL z nowym obiektem/wrapperem agregujecym np.tylko te dwie kolumny)
+
+- Naming Query - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
+JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania aplikacji, weryfikowana jest poprawnosc SQL przy startowaniu aplikacji czy nie ma błędu składniowego(zaleta)
+
+
 
 ***
 
