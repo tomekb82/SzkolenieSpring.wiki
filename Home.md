@@ -69,3 +69,15 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 
 # Dzień 2
+
+- python: 
+
+http://workshop-python.readthedocs.org/en/latest/
+
+http://www.infoq.com/presentations/dynamic-static-typing
+
+
+
+
+
+
