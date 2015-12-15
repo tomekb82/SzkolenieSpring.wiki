@@ -150,6 +150,19 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - zalecane uzywanie automatycznie generowanych identyfikatorow
 
+- generacja kluczy SEQUENCE: niebezpieczeństwo istnienia tych samych kluczy przy własnej implementacji, lepiej generować z poziomu entity menagera, wykorzystywane przy wielokrotnym wstawianiu elementów do bazy danych
+
+- normalnie SEQUENCE - generuje sekwencje id dla każdej tabeli
+
+- SEQUENCE.AUTO - wtedy SEQUENCE jeden dla wszystkich tabel
+
+- OneToOne - nie działa Lazy
+
+- strona właścicielska - dodajemy 'mappedBy'
+
+- klasy powinny miec hashCode() i equals() jezeli uzywaja kolekcji hashujacych
+
+- idea - akstracka interfejsu z implementacji (dla DAO)
 
 ***
 
