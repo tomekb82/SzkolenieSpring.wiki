@@ -100,7 +100,7 @@ Spring tworzy ten plik w locie
 
 - **ElasticSearch** - zaimplementowan skomplikowane algorytmy porównywania znaków,
 
-- wyświetlanie zapytań:
+- wyświetlanie zapytań (należy ustawic dla hibernate, nie dla springa, dodano też formatowanie)
 
     `<property name="jpaVendorAdapter">`
 
