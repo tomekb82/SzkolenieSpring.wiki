@@ -43,15 +43,17 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - dodawanie placeholderow:
 
-    <context:property-placeholder location="system.properties"/>
-    @Value("${city}")
-    private String city;
+    `<context:property-placeholder location="system.properties"/>`
+
+    `@Value("${city}")`
+
+    `private String city;`
 
 - preferowane dodawanie adnotacji @Autowired w seeterach a nie konstruktorach, bo za dużo zmiennych dodajemy
 
 - dodawanie kolejnych plikow konfiguracyjnych xml w kontekscie przez:
 
-    <import resource="" />
+    `<import resource="" />`
 
 - dodawanie obiektów specjalnych: implementacja **BeanPostProcessor**() (metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
 
@@ -88,6 +90,8 @@ http://www.infoq.com/presentations/dynamic-static-typing
 - zalecana definicja **Entity Managera** - cała definicja w kontekście Springa, bez tworzenia pliku persistence.xml,
 Spring tworzy ten plik w locie
 
+- starajmy się nie definiować Dialektu w Entity Managerze
+
 - nie ustawiac typu bazy danych w **Entity Managerze** - konsola JPA w Idea ma z tym problemy
 
 - bazy embedded: **Derby** (działa też w inny trybach: server, pełni funkcjonalna), **H2**(polecana, pozwala na wyszikwanie pełnotekstowe), **HSQL**(ma journale - trzyma informacje w pamieci, bezpieczne, baza przy zamykaniu moze zapisywac dane w journalu, dane pliku trafiaja to pliku *.sql i dane moga byc wykorzystywane jako dane wsadowe)  
@@ -96,7 +100,31 @@ Spring tworzy ten plik w locie
 
 - **ElasticSearch** - zaimplementowan skomplikowane algorytmy porównywania znaków,
 
-- 
+- wyświetlanie zapytań:
+
+    `<property name="jpaVendorAdapter">`
+
+        `<bean class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">`
+
+            `<!--<property name="generateDdl" value="true" />-->`
+
+            `<property name="showSql" value="true"/>`
+
+        `</bean>`
+
+    `</property>`
+
+    `<property name="jpaProperties">`
+
+        `<props>`
+
+            `<prop key="hibernate.hbm2ddl.auto">create</prop>`
+
+            `<prop key="hibernate.format_sql">true</prop>`
+
+        `</props>`
+
+    `</property>`
 
 
 
