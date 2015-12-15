@@ -67,6 +67,7 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - **@Value** bierze jako pierwsze, olewa/nadpisuje wartosci z xml/adnotacji
 
+***
 
 # Dzień 2 - JPA
 
@@ -96,4 +97,20 @@ Spring tworzy ten plik w locie
 - polecany PostgreSQL od MySQL
 
 - **ElasticSearch** - zaimplementowan skomplikowane algorytmy porównywania znaków,
+
+
+
+
+
+***
+
+# Dzień 3 
+
+***
+
+# Dzień 4 
+
+***
+
+# Dzień 5 
 
