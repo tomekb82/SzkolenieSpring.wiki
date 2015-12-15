@@ -164,6 +164,9 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - idea - akstracka interfejsu z implementacji (dla DAO)
 
+- persist() - dostajemy id od razu, merge() działa inaczej, id dostaniemy dopiero po zakomitowaniu transakcji
+
+
 ***
 
 # Dzień 3 
