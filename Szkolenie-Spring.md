@@ -1,6 +1,6 @@
 # Szkolenie Spring
 
-Repo: 
+- repo: 
 
     `https://github.com/alapierre`
 
