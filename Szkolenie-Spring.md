@@ -8,7 +8,7 @@ https://github.com/alapierre
 
 https://github.com/alapierre/asseco_2015_12_14
 
-- należy używać Springowego **REST **zamiast Jersey, bo jest pełne wsparcie
+- należy używać Springowego **REST** zamiast Jersey, bo jest pełne wsparcie
 
 - **OAuth** - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
 
@@ -126,7 +126,20 @@ Spring tworzy ten plik w locie
 
     `</property>`
 
+- Silniki bazy danych **ORM**: **Oracle TopLink** (open source: **Eclipse Link**), **Hibernate**, **Apache iBatis**, **JDO** (Java Data Objects), 
 
+- Hiberanate-JPA vs Hibernate-sessionFactory: wolniej działają zapytania w JPA niż na session-factory, jest dedkowany most dla JPA który zwalnia, wbudowany na session jest szybszy, Spring Data działa tylko dla JPA (!), 
+
+- wybierajmy adnotacje JPA zamiast Hibernate, jest czytelniej i uniwersalniej, chyba, że w JPA czegos nie ma,
+**Java Validation** mozemy rozszerzyc np.**Hibernate Validator**
+
+- konfiguracje związane z mapowaniem, wczesniej w plikach xml (*.hbm), aktualnie w plikach java, doclety
+
+- Spring Roo - w nim obiekty zawierają metody do
+
+- stosujmy ORM, aktualnie rzadko ORM powoduje problemy, który nie dałoby się rozwiazać (napisanie query w inny sposób, second level cache, zmiana modelu - adnotacje)
+
+- 
 
 ***
 
