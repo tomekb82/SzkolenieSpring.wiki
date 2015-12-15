@@ -144,6 +144,11 @@ Spring tworzy ten plik w locie
 - Naming Query - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
 JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania aplikacji, weryfikowana jest poprawnosc SQL przy startowaniu aplikacji czy nie ma błędu składniowego(zaleta)
 
+- jezeli klucz ma wartosc NULL (lub 0) - oznacza to nowy obiekt, jezeli klucz istnieje obiekt istnieje, mozna wykonac update
+
+- Encje posiadają identyfikatory, to odróznia je od zwykłych encji
+
+- zalecane uzywanie automatycznie generowanych identyfikatorow
 
 
 ***
