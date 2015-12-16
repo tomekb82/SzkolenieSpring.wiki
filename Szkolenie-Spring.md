@@ -174,12 +174,27 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - projekt 'https://github.com/alapierre/hibernate-forms' - przykład dla złożonych kluczy
 
+- **LocalEntityManagerFactoryBean** - enitity manager zarządzany przez wymaga pliku persistence.xml
 
+- **LocalContainerEntityManagerFactoryBean** - enitity manager zarządzany przez kontener, kontenerem może byc sam kontekst Springa, entity manager zarządzalny przez Springa, nie wymaga pliku persisntence.xml
 
+- **SharedContainerEntityManagerFactoryBean** - enitiy manager zarządzany przez serwer JEE (JBOSS)
+
+- uwaga: autoinkrementowane indeksy, w testach, poza transakcja sa inkrementowana
+
+- **Cache** : używać produkcyjnie **EHCache**- wspiera klastrowanie (można korzystać z tego samego cache' na różnych stacjach roboczych, bez dostępu do bazy danych bezpośrednio, przyspiesza dostep do danych które sa pobierane bezposrednio z cache)
+
+- bazy nierelacyjne: MongoDB(dokumentacyjna), Neo4J(grafowa: node'y i relacje), Redis(para klucz-wartość)
+
+- MongoDB: 1)przechowywanie indeksów pełnotekstowych (integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model)
 
 ***
 
-## Dzień 3 
+## Dzień 3 - Spring Data
+
+- Spring Data: dodanie dependencji do mavena, konfiguracja w kontekscie Springa
+
+    `<jpa:repositories base-package="pl.sages.spring.lab.dao"/>`
 
 ***
 
