@@ -316,6 +316,16 @@ Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
 -- 2 poziomu budowania uprawnień: GRUPY i ROLE
 
 
+- **Spring Boot** - STANDARYZACJA, KONWENCJA nad KONFIGURACJĄ
+
+    `New->Project-->Spring Initializer`
+
+-- zawiera pluginy z wbudowaną konfiguracją, którą mozemy sami nadpisywać 
+
+-- konwencja: przejście na JavaConfig jeżeli używamy SpringBoot
+
+-- właczamy wszystko przez adnotacje w konfiguracji @Enable...
+
 Idea skróty: Ctrl + TAB
 
 ***
