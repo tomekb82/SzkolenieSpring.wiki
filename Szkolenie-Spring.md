@@ -269,9 +269,9 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
     `@ResponseStatus`  
 
-lub (zalecane podejście)
+lub (zalecane podejście przez **ResponseEntity**)
 
-    `**ResponseEntity**.ok(obiekt)`
+    `ResponseEntity.ok(obiekt)`
 
 - standard zwracania odpowiedzi:
 
