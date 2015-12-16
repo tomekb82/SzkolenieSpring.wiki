@@ -293,6 +293,12 @@ Podobno w javascript łatwiej to obsłużyć?
 
 - **Spring Security**
 
+-- repo: 
+
+    `https://github.com/alapierre/sample/tree/master/spring-security-acl`
+
+    `https://github.com/alapierre/sample/tree/master/spring-rest-oauth`
+
 Mamy menadźera autentykacji, który łączy się z różnymi dostawcami autentykacji (LDAP, baza danych, pliki)
 
 Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
