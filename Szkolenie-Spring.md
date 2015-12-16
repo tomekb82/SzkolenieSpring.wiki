@@ -222,9 +222,15 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **AngularJS** - problem z listami, za dużo elementów (zmiana na zwykłe listy jquery: **datatables.net**, ma szybkie wyszukiwanie, można ładować po stronie gdy jest dużo danych)
 
-- **AOP**:
+- **AOP**: 
 
+w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
 
+nie można dodawać aspektów do PÓL, tylko do metod
+
+inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
+
+3) rozwiązanie jest najlepsze
 
 ***
 
