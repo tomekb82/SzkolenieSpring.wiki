@@ -261,9 +261,27 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
     `Run->Edit Configuration->Tomcat Server->Local-> Wskaż ścieżke do Tomcat'a -> Fix -> (war exploeded)`
 
 
-- REST Console/ Postman
+- **REST Console**/ **Postman**
 
 - wysyłanie całych obiektów (kryteriów) do pobierania: lepiej POST bo niektóre serwery mogą odrzucić, ale przez GET mamy cache'owanie wiec lepiej to sprawdzic czy dziala w realu
+
+- konwencja zwracania obiektów w REST-API: 
+
+    `@ResponseStatus`  
+
+lub
+
+    `ResponseEntity.ok(obiekt)`
+
+- standard zwracania odpowiedzi:
+
+1. Wysyłam żądanie POST
+2. Zwracam w headerze location z url do resource który zapisałem
+3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
+
+Podobno w javascript łątwiej to obsłużyć?
+
+
 
 ***
 
