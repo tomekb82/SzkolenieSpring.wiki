@@ -202,7 +202,15 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - Spring Data - działa zagnieżdżanie zapytań np. Invoice(pole seller)->Contact(pole address)->Address(pole city): findBySellerAddressCity()
 
-- baza danych **DERBY** - jest wrzucona z każdą wersja javy: _jdk/db/bin/startNetworkServer.bat_
+- baza danych **DERBY** - jest wrzucona z każdą wersja javy: _jdk/db/bin/startNetworkServer.bat_ (wersja 10.10.1.3)
+
+    `jdbc.url=jdbc:derby://localhost:1527/crm;create=true`
+
+- idea-> Database: ustawiamy typ Data Source oraz Table Editor
+
+- idea -> Facets -> JPA -> ustaw Default JPA Provider: Hibernate
+
+
 
 
 ***
