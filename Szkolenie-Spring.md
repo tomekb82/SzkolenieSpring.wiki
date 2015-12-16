@@ -240,8 +240,21 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **Spring loaded** - działa ze Spring Boot, oczywiście gorzej działa niz JRebel
 
-- 
+- **Spring MVC**: 3 warstwowa struktura, warstwa klienta(cienki/gruby klient), warstwa komunikacji/serwisów (REST,...), warstwa logiki biznesowej
 
+-- Kontroler - serwisy, zawiera logikę biznesową, Model, Widoki
+
+-- Wzorzec Front Controller, Dispatcher Servlet
+
+-- mozna przyspiszyć dzialanie przez uzycie artefaktu **maven**'owego
+
+-- repo: _**https://github.com/SoftProject/commons-archetypes**_
+
+1. Zklonować repo
+2. File->New->Project->Maven-> Dodaj artefakt mvn-spring-data podając nazwe pakietu i numer wersji
+3. Dodaj dodatkowe property: package
+
+- uruchomienie tomcat'a z idei: Run->Edit Configuration->Tomcat Server->Local-> Wskaż ścieżke do Tomcat'a -> Fix -> (...exploeded)
 
 
 ***
