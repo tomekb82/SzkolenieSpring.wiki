@@ -184,9 +184,9 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - **Cache** : używać produkcyjnie **EHCache**- wspiera klastrowanie (można korzystać z tego samego cache' na różnych stacjach roboczych, bez dostępu do bazy danych bezpośrednio, przyspiesza dostep do danych które sa pobierane bezposrednio z cache)
 
-- bazy nierelacyjne: MongoDB(dokumentacyjna), Neo4J(grafowa: node'y i relacje), Redis(para klucz-wartość)
+- bazy nierelacyjne: **MongoDB**(dokumentacyjna), **Neo4J**(grafowa: node'y i relacje), **Redis**(para klucz-wartość)
 
-- MongoDB: 1)przechowywanie indeksów pełnotekstowych (integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model)
+- **MongoDB** - użycie: 1)przechowywanie indeksów pełnotekstowych (dobra integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model)
 
 ***
 
@@ -195,6 +195,15 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 - Spring Data: dodanie dependencji do mavena, konfiguracja w kontekscie Springa
 
     `<jpa:repositories base-package="pl.sages.spring.lab.dao"/>`
+
+- implementujemy w DAO: **CrudRepository** lub **JpaRepository** (ma flush'a)
+
+- SpringData - automatycznie dodaje @Transactional, automatycznie tworzy transakcje, nie zwalnia nas z pamietania i dodawania na serwisach adnotacji @Transactional
+
+- Spring Data - działa zagnieżdżanie zapytań np. Invoice(pole seller)->Contact(pole address)->Address(pole city): findBySellerAddressCity()
+
+- baza danych **DERBY** - jest wrzucona z każdą wersja javy: _jdk/db/bin/startNetworkServer.bat_
+
 
 ***
 
