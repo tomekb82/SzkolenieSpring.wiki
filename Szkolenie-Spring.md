@@ -260,6 +260,16 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
     `Run->Edit Configuration->Tomcat Server->Local-> Wskaż ścieżke do Tomcat'a -> Fix -> (war exploeded)`
 
+- **DTO**  - używamy modelu DTO, uproszczonego modelu, aby mial w strukturze splaszczonej wystawiony uproszczony model, API powinno byc stale (po zmianie modelu)
+
+-- Model Mapper: www: _modelmapper.org_ - konwersja automatyczna
+
+UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wygodnie jest stworzyc sobie fabryke (wazne aby bylo to bezpieczne dla watkow)
+
+-- Orika - tworzymy mapper, zapisany w fabryce i korzystamy juz z obiektu z fabryki, bedzie szybszy od wszystkich innych (np.Model Mapper)
+
+-- jezeli cos trzeba dociagnac mozna dodac w konwerterach/mapperach adnotacje Transactional w metodzie
+
 
 - **REST Console**/ **Postman**
 
@@ -279,9 +289,28 @@ lub (zalecane podejście przez **ResponseEntity**)
 2. Zwracam w Headerze w polu Location z url do resource który zapisałem
 3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
 
-Podobno w javascript łątwiej to obsłużyć?
+Podobno w javascript łatwiej to obsłużyć?
+
+- **Spring Security**
+
+Mamy menadźera autentykacji, który łączy się z różnymi dostawcami autentykacji (LDAP, baza danych, pliki)
+
+Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
+
+-- określanie dostępności dla URLi w pliku konfiguracyjnym Springa
+
+    `<security:http>`
+
+-- w **web.xml** włączmy obsługę security - definiuje ze wszystko ma przechodzic przez security, ustawiamy w _contextConfigLocation_ ścieżkę w classpath to pliku security(_classpath:spring-mvc-security.xml_)
+
+-- w Postman ustawiamy **BasicAuth** (login i hasło)
+
+-- reguły dla ról definiujemy na poziomie urli/http lub na poziomie usług/kontrolerów
+
+-- 2 poziomu budowania uprawnień: GRUPY i ROLE
 
 
+Idea skróty: Ctrl + TAB
 
 ***
 
