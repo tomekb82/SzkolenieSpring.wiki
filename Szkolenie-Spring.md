@@ -326,6 +326,14 @@ Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
 
 -- właczamy wszystko przez adnotacje w konfiguracji @Enable...
 
+- **WebJar **- po stronie serwerowej nie dołączmy już *.js, *.html, *.css - dodajemy np. dependencje w mavenie do jquery, boostrap, itp.
+
+-- webjar jest wystawiony, nie trzeba dolaczac juz do projektu bibliotek
+
+    `localhost:8080/webjars/jquesry/2/1/4/jquery.min.js`
+
+- w projekcie ustawiamy Spring Boot'a jako parent - ustawia jeszcze zmienne ktore dodajac go jako dependencje musielibysmy ustawiac
+
 Idea skróty: Ctrl + TAB
 
 ***
