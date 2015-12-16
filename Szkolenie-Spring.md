@@ -246,16 +246,24 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 -- Wzorzec Front Controller, Dispatcher Servlet
 
--- mozna przyspiszyć dzialanie przez uzycie artefaktu **maven**'owego
+-- mozna przyspieszyć dzialanie przez uzycie artefaktu **maven**'owego
 
--- repo: _**https://github.com/SoftProject/commons-archetypes**_
+--- repo: _**https://github.com/SoftProject/commons-archetypes**_
 
-1. Zklonować repo
+1. Sklonować repo
+
 2. File->New->Project->Maven-> Dodaj artefakt mvn-spring-data podając nazwe pakietu i numer wersji
+
 3. Dodaj dodatkowe property: package
 
-- uruchomienie tomcat'a z idei: Run->Edit Configuration->Tomcat Server->Local-> Wskaż ścieżke do Tomcat'a -> Fix -> (...exploeded)
+- uruchomienie serwera **Tomcat** z idei: 
 
+    `Run->Edit Configuration->Tomcat Server->Local-> Wskaż ścieżke do Tomcat'a -> Fix -> (war exploeded)`
+
+
+- REST Console/ Postman
+
+- wysyłanie całych obiektów (kryteriów) do pobierania: lepiej POST bo niektóre serwery mogą odrzucić, ale przez GET mamy cache'owanie wiec lepiej to sprawdzic czy dziala w realu
 
 ***
 
