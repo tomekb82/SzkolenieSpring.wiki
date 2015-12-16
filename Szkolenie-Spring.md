@@ -276,7 +276,7 @@ lub
 - standard zwracania odpowiedzi:
 
 1. Wysyłam żądanie POST
-2. Zwracam w headerze location z url do resource który zapisałem
+2. Zwracam w Headerze w polu Location z url do resource który zapisałem
 3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
 
 Podobno w javascript łątwiej to obsłużyć?
