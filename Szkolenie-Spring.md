@@ -206,10 +206,23 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
     `jdbc.url=jdbc:derby://localhost:1527/crm;create=true`
 
-- idea-> Database: ustawiamy typ Data Source oraz Table Editor
+(_https://db.apache.org/derby/releases/release-10.12.1.1.cgi_)
 
-- idea -> Facets -> JPA -> ustaw Default JPA Provider: Hibernate
+- idea: konfiguracja bazy danych
+    
+    `-> Database: ustawiamy typ Data Source oraz Table Editor`
+    
+    `Project Settings -> Facets -> JPA -> ustaw Default JPA Provider: Hibernate`
 
+    `-> View->Persistence- > na entity maneger wybieram Assign Data Source; wybieramy teraz -> Console (JPA Console)`
+
+po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Data
+
+- **Criteria API**: nie trzeba sklejać zapytań, budowanie dynamiczne zapytań, budowanie SQL na podstawie co użytkownik może wyklikać, nie wiadomo co user moze zapytać(ankieta), wtedy przydaje sie Criteria API
+
+- **AngularJS** - problem z listami, za dużo elementów (zmiana na zwykłe listy jquery: **datatables.net**, ma szybkie wyszukiwanie, można ładować po stronie gdy jest dużo danych)
+
+- **AOP**:
 
 
 
