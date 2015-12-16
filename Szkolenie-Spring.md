@@ -336,6 +336,8 @@ Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
 
 Idea skróty: Ctrl + TAB
 
+Można z poziomu Idei wygenerowac sobie plik .gitignore korzystajac z szablonow.
+
 ***
 
 ## Dzień 4 
