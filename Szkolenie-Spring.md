@@ -224,13 +224,25 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **AOP**: 
 
-w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
+-- w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
 
-nie można dodawać aspektów do PÓL, tylko do metod
+-- nie można dodawać aspektów do PÓL, tylko do metod
 
-inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
+-- inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
 
 3) rozwiązanie jest najlepsze
+
+-- zawsze w Springu odwołujemy się przez **interfejsy** nie przez **implementacje**(proxy AOP dodaj na przykład rzeczy to interfejsu, a nie do implementacji)
+
+-- dodawanie aspektów proxy tworzy z obiektu PROXY, czyli 1) dla właczonego aop a.class (=$Proxy) 2) dla wyłączonego aop a.class (aImpl.class)
+
+- JAVA9: **Dynamic Code Evolution VM** -> Binaries: zmiana klas w locie bez restartu serwera, ma stać się cześcią javy, wersja 0.2, nie rozwija się(lobbing?), działa w ramach JVM'a
+
+- **Spring loaded** - działa ze Spring Boot, oczywiście gorzej działa niz JRebel
+
+- 
+
+
 
 ***
 
