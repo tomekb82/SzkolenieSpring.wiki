@@ -383,8 +383,30 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
     repo: `https://github.com/landrzejewski/Szkolenie`
 
-
 - typy: String, number(stalo i zmiennoprzecinkowe), boolean, undefined (bez przypisania wartosci, to nie to samo co null, ani razu nie przypisana wartosc)
+
+- tworzymy obiekty przez literały: 
+
+    `var t = new Array();`   -- nie jest zalecane, bo zachowuje sie inaczej w zaleznosci co do nich podamy, nie uzywamy funkcji
+
+    uzywamy literały: []-dodawanie tabeli , {} - dodawanie obiektu
+
+
+- ładowanie skryptów javascript: w `<head>` lub `<body>`, preferuje sie dodawania na koncu `<body>`
+
+- nie zamykamy skryptu tylko używamy konwencji: 
+
+    `<script src="test.js"></script> zamiast <script/>`
+
+    <script defer async> - nie mozna używać RAZEM tych dwóch rzeczy
+
+**'defer'** - odwlekamy wykonanie body zanim js w head sie nie wykonaja, zapewnia wywolania kolejnosci i odwleczenie wywolania skryptu do momentu kiedy body zostanie przetworzone
+
+**'async'** - mówią ze skrypty od siebie nie zależą, skrypty moga zostać niezależnie załadowane, zapewnia pełną asynchroniczność przy ładowaniu skryptów
+
+
+- 
+
 
 
 ***
