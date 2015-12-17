@@ -530,6 +530,9 @@ pozwala na rozszerzanie standardowego HTML'a (dyrektywy),
 
 -- kontroler tylko ma wystawiac dane, serwis powinien wystawiac dane
 
+-- serwisy są singletonami, kontrolery są tworzone za każdym razem
+
+
 
 
 ***
