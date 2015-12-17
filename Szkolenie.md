@@ -539,10 +539,10 @@ pozwala na rozszerzanie standardowego HTML'a (dyrektywy),
 
 - ładowanie dużej liczby danych z tabel: można załadować dane do LocalStorage, podmiana contentu jak w mobilnych przy scrollu
 
-- Web Flow - LocalStorage, SessionStorage, IndexDB - pamiętanie kontekstu
+- realizacja Web Flow w aplikacji SPA(javascript/angular) - wykorzystanie LocalStorage, SessionStorage, IndexDB do zapamietywania kontekstu, zapisywania ustawien uzytkownika
 
 - OAuth - wysyłamy post z danymi do logowania, dostajemy token z serwera, w każdym żadaniu odsyłamy go w nagłówku,
-jezeli serwer uzna ze jest zły to odrzuci
+jezeli serwer uzna ze jest zły to odrzuca
 
 
 
