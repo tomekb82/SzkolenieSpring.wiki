@@ -384,7 +384,7 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
     repo: `https://github.com/landrzejewski/Szkolenie`
 
 
-
+- typy: String, number(stalo i zmiennoprzecinkowe), boolean, undefined (bez przypisania wartosci, to nie to samo co null, ani razu nie przypisana wartosc)
 
 
 ***
