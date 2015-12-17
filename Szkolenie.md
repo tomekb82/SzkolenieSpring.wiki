@@ -532,6 +532,10 @@ pozwala na rozszerzanie standardowego HTML'a (dyrektywy),
 
 -- serwisy są singletonami, kontrolery są tworzone za każdym razem
 
+- ładowanie dużej liczby danych z tabel: można załadować dane do LocalStorage, podmiana contentu jak w mobilnych przy scrollu
+
+
+
 
 
 
