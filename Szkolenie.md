@@ -490,6 +490,15 @@ call() - po przecinku
 
     `}`
 
+- bower - dodajemy zależności
+
+-- dodajemy plik `.bowerrc` w glownym pliku projektu
+
+-- instalacja nodejs w windows
+
+-- instalacja bower
+
+    `npm install -g bower`
 
 
 ***
