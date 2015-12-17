@@ -192,6 +192,8 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 ## Dzień 3 - Spring Data
 
+- źródła : branch '_**lab02**_', '_**spring-aspect**_', '_**spring-mvc**_', '_**spring-boot**_'
+
 - Spring Data: dodanie dependencji do mavena, konfiguracja w kontekscie Springa
 
     `<jpa:repositories base-package="pl.sages.spring.lab.dao"/>`
@@ -346,6 +348,8 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 ***
 
 ## Dzień 4 - Javascript/ AngularjS
+
+- źródła : branch '_**javascript**_', '_**angular**_'
 
 repo:  
 
