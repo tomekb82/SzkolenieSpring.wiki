@@ -474,10 +474,11 @@ call() - po przecinku
 
 - w javascript jest **scope leksykalny** - liczy sie miejsce defnicji zapisu a nie miejsce wywolania(dostępu)
 
-- 
+- kod w funkcji wykona się tylko raz: singleton przez dodanie nawiasów `(function(){...})()`
 
+- skrypt umieszczony w `<script src= >` jest brany, to co w body jest olewane
 
-
+- w funkcji konstruujacej klasy potomnej w prototypie ustawiamy prototypna instancje obiektu konstrujacego klase bazowa
 
 ***
 
