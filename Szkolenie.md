@@ -343,7 +343,7 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
 ***
 
-## Dzień 4 - Javascript
+## Dzień 4 - Javascript/ AngularjS
 
 repo:  
 
