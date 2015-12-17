@@ -482,6 +482,13 @@ call() - po przecinku
 
 - 2 sposoby dziedziczenia: 1) przez prototyp 2) przez mix'y (kopiowanie referencji do kluczy z jednego obiektu do drugiego)
 
+- weryfikacja czy modul 'core' jest dostępny:
+
+    `if(!core){`
+
+        `throw new Error('Core library not found');`
+
+    `}`
 
 
 
