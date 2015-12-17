@@ -222,7 +222,7 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **AngularJS** - problem z listami, za dużo elementów (zmiana na zwykłe listy jquery: **datatables.net**, ma szybkie wyszukiwanie, można ładować po stronie gdy jest dużo danych)
 
-### **AOP**: 
+### **AOP**
 
 - w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
 
@@ -240,7 +240,9 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **Spring loaded** - działa ze Spring Boot, oczywiście gorzej działa niz JRebel
 
-### **Spring MVC**: 3 warstwowa struktura, warstwa klienta(cienki/gruby klient), warstwa komunikacji/serwisów (REST,...), warstwa logiki biznesowej
+### **Spring MVC**
+
+- 3 warstwowa struktura, warstwa klienta(cienki/gruby klient), warstwa komunikacji/serwisów (REST,...), warstwa logiki biznesowej
 
 - Kontroler - serwisy, zawiera logikę biznesową, Model, Widoki
 
@@ -262,7 +264,7 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **DTO**  - używamy modelu DTO, uproszczonego modelu, aby mial w strukturze splaszczonej wystawiony uproszczony model, API powinno byc stale (po zmianie modelu)
 
--- Model Mapper: www: _modelmapper.org_ - konwersja automatyczna
+- Model Mapper: www: _modelmapper.org_ - konwersja automatyczna
 
 UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wygodnie jest stworzyc sobie fabryke (wazne aby bylo to bezpieczne dla watkow)
 
@@ -285,7 +287,7 @@ lub (zalecane podejście przez **ResponseEntity**)
 
 - standard zwracania odpowiedzi:
 
-   1. Wysyłam żądanie POST
+    1. Wysyłam żądanie POST
     2. Zwracam w Headerze w polu Location z url do resource który zapisałem
     3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
 
@@ -299,9 +301,9 @@ Podobno w javascript łatwiej to obsłużyć?
 
     `https://github.com/alapierre/sample/tree/master/spring-rest-oauth`
 
-Mamy menadźera autentykacji, który łączy się z różnymi dostawcami autentykacji (LDAP, baza danych, pliki)
+- Mamy menadźera autentykacji, który łączy się z różnymi dostawcami autentykacji (LDAP, baza danych, pliki)
 
-Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
+- Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
 
 - określanie dostępności dla URLi w pliku konfiguracyjnym Springa
 
