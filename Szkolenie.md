@@ -513,6 +513,22 @@ call() - po przecinku
     `bower install mustache--save`
 
 
+- **AngularJS**
+
+    `bower install jquery --save`
+
+    `bower install bootstrap --save`
+
+    `bower install angular --save`
+
+    `bower install angular-route --save`
+
+
+
+-- 
+
+
+
 ***
 
 ## Dzień 5 
