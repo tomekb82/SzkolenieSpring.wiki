@@ -464,8 +464,17 @@ jak się bronić przed brakiem new():
 apply() - podajemy tablice
 call() - po przecinku 
 
+    `var config = {`
+        `color: 'blue'`
+    `};`
 
+    `printColor.call(color);`
 
+- **hermetezyzacja**: zagnieżdżanie funkcji
+
+- w javascript jest **scope leksykalny** - liczy sie miejsce defnicji zapisu a nie miejsce wywolania(dostępu)
+
+- 
 
 
 
