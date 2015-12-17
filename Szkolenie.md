@@ -222,39 +222,39 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **AngularJS** - problem z listami, za dużo elementów (zmiana na zwykłe listy jquery: **datatables.net**, ma szybkie wyszukiwanie, można ładować po stronie gdy jest dużo danych)
 
-- **AOP**: 
+### **AOP**: 
 
--- w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
+- w Springu aspekty działają przez proxy, tworzone jest proxy(posrednik) króry bada interfejs, w proxy dodajemy nowe metody, obiekt proxy deleguje poźniej wykonanie to właściwego obiektu (target, implemetacja interfejsu)
 
--- nie można dodawać aspektów do PÓL, tylko do metod
+- nie można dodawać aspektów do PÓL, tylko do metod
 
--- inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
+- inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
 
 3) rozwiązanie jest najlepsze
 
--- zawsze w Springu odwołujemy się przez **interfejsy** nie przez **implementacje**(proxy AOP dodaj na przykład rzeczy to interfejsu, a nie do implementacji)
+- zawsze w Springu odwołujemy się przez **interfejsy** nie przez **implementacje**(proxy AOP dodaj na przykład rzeczy to interfejsu, a nie do implementacji)
 
--- dodawanie aspektów proxy tworzy z obiektu PROXY, czyli 1) dla właczonego aop a.class (=$Proxy) 2) dla wyłączonego aop a.class (aImpl.class)
+- dodawanie aspektów proxy tworzy z obiektu PROXY, czyli 1) dla właczonego aop a.class (=$Proxy) 2) dla wyłączonego aop a.class (aImpl.class)
 
 - JAVA9: **Dynamic Code Evolution VM** -> Binaries: zmiana klas w locie bez restartu serwera, ma stać się cześcią javy, wersja 0.2, nie rozwija się(lobbing?), działa w ramach JVM'a
 
 - **Spring loaded** - działa ze Spring Boot, oczywiście gorzej działa niz JRebel
 
-- **Spring MVC**: 3 warstwowa struktura, warstwa klienta(cienki/gruby klient), warstwa komunikacji/serwisów (REST,...), warstwa logiki biznesowej
+### **Spring MVC**: 3 warstwowa struktura, warstwa klienta(cienki/gruby klient), warstwa komunikacji/serwisów (REST,...), warstwa logiki biznesowej
 
--- Kontroler - serwisy, zawiera logikę biznesową, Model, Widoki
+- Kontroler - serwisy, zawiera logikę biznesową, Model, Widoki
 
--- Wzorzec Front Controller, Dispatcher Servlet
+- Wzorzec Front Controller, Dispatcher Servlet
 
--- mozna przyspieszyć dzialanie przez uzycie artefaktu **maven**'owego
+- mozna przyspieszyć dzialanie przez uzycie artefaktu **maven**'owego
 
---- repo: _**https://github.com/SoftProject/commons-archetypes**_
+    repo: _**https://github.com/SoftProject/commons-archetypes**_
 
-1. Sklonować repo
+    1. Sklonować repo
 
-2. File->New->Project->Maven-> Dodaj artefakt mvn-spring-data podając nazwe pakietu i numer wersji
+    2. File->New->Project->Maven-> Dodaj artefakt mvn-spring-data podając nazwe pakietu i numer wersji
 
-3. Dodaj dodatkowe property: package
+   3. Dodaj dodatkowe property: package
 
 - uruchomienie serwera **Tomcat** z idei: 
 
@@ -266,9 +266,9 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wygodnie jest stworzyc sobie fabryke (wazne aby bylo to bezpieczne dla watkow)
 
--- Orika - tworzymy mapper, zapisany w fabryce i korzystamy juz z obiektu z fabryki, bedzie szybszy od wszystkich innych (np.Model Mapper)
+- Orika - tworzymy mapper, zapisany w fabryce i korzystamy juz z obiektu z fabryki, bedzie szybszy od wszystkich innych (np.Model Mapper)
 
--- jezeli cos trzeba dociagnac mozna dodac w konwerterach/mapperach adnotacje Transactional w metodzie
+- jezeli cos trzeba dociagnac mozna dodac w konwerterach/mapperach adnotacje Transactional w metodzie
 
 
 - **REST Console**/ **Postman**
@@ -285,15 +285,15 @@ lub (zalecane podejście przez **ResponseEntity**)
 
 - standard zwracania odpowiedzi:
 
-1. Wysyłam żądanie POST
-2. Zwracam w Headerze w polu Location z url do resource który zapisałem
-3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
+   1. Wysyłam żądanie POST
+    2. Zwracam w Headerze w polu Location z url do resource który zapisałem
+    3. Uderzam pod zwrocony request po ten obiekt aby go pobrac
 
 Podobno w javascript łatwiej to obsłużyć?
 
-- **Spring Security**
+### **Spring Security**
 
--- repo: 
+    repo: 
 
     `https://github.com/alapierre/sample/tree/master/spring-security-acl`
 
@@ -303,32 +303,32 @@ Mamy menadźera autentykacji, który łączy się z różnymi dostawcami autenty
 
 Dostawcy/Providerzy: Dao(baza danych), LDAP, Remote (wywołanie serwisu), Jass
 
--- określanie dostępności dla URLi w pliku konfiguracyjnym Springa
+- określanie dostępności dla URLi w pliku konfiguracyjnym Springa
 
     `<security:http>`
 
--- w **web.xml** włączmy obsługę security - definiuje ze wszystko ma przechodzic przez security, ustawiamy w _contextConfigLocation_ ścieżkę w classpath to pliku security(_classpath:spring-mvc-security.xml_)
+- w **web.xml** włączmy obsługę security - definiuje ze wszystko ma przechodzic przez security, ustawiamy w _contextConfigLocation_ ścieżkę w classpath to pliku security(_classpath:spring-mvc-security.xml_)
 
--- w Postman ustawiamy **BasicAuth** (login i hasło)
+- w Postman ustawiamy **BasicAuth** (login i hasło)
 
--- reguły dla ról definiujemy na poziomie urli/http lub na poziomie usług/kontrolerów
+- reguły dla ról definiujemy na poziomie urli/http lub na poziomie usług/kontrolerów
 
--- 2 poziomu budowania uprawnień: GRUPY i ROLE
+- 2 poziomu budowania uprawnień: GRUPY i ROLE
 
 
-- **Spring Boot** - STANDARYZACJA, KONWENCJA nad KONFIGURACJĄ
+### **Spring Boot** - STANDARYZACJA, KONWENCJA nad KONFIGURACJĄ
 
     `New->Project-->Spring Initializer`
 
--- zawiera pluginy z wbudowaną konfiguracją, którą mozemy sami nadpisywać 
+- zawiera pluginy z wbudowaną konfiguracją, którą mozemy sami nadpisywać 
 
--- konwencja: przejście na JavaConfig jeżeli używamy SpringBoot
+- konwencja: przejście na JavaConfig jeżeli używamy SpringBoot
 
--- właczamy wszystko przez adnotacje w konfiguracji @Enable...
+- właczamy wszystko przez adnotacje w konfiguracji @Enable...
 
 - **WebJar **- po stronie serwerowej nie dołączmy już *.js, *.html, *.css - dodajemy np. dependencje w mavenie do jquery, boostrap, itp.
 
--- webjar jest wystawiony, nie trzeba dolaczac juz do projektu bibliotek
+- webjar jest wystawiony, nie trzeba dolaczac juz do projektu bibliotek
 
     `localhost:8080/webjars/jquesry/2/1/4/jquery.min.js`
 
