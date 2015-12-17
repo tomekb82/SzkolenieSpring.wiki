@@ -467,6 +467,7 @@ zapomnienie o new() - działamy na **window()**, mamy globalne zmienne
 - **call**, **apply** - umozliwia przebindowanie funkcji, określa w ramach jakiego kontekstu uruchamiamy, zmieniamy wskazanie this'a, wykorzystywane aby this wskazywal na obiekt który wywołał zdarzenie
 
 apply() - podajemy tablice
+
 call() - po przecinku 
 
     `var config = {`
