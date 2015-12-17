@@ -528,14 +528,14 @@ call() - po przecinku
 
     `bower install angular-route --save`
 
--- do Single Page Applications, bez przeładowania stron
+- do Single Page Applications, bez przeładowania stron
 
--- automatyczne bindowanie, podział na moduły, działa wstrzykiwanie zależności, rozdzielenie logiki od widoków, 
+- automatyczne bindowanie, podział na moduły, działa wstrzykiwanie zależności, rozdzielenie logiki od widoków, 
 pozwala na rozszerzanie standardowego HTML'a (dyrektywy), 
 
--- kontroler tylko ma wystawiac dane, serwis powinien wystawiac dane
+- kontroler tylko ma wystawiac dane, serwis powinien wystawiac dane
 
--- serwisy są singletonami, kontrolery są tworzone za każdym razem
+- serwisy są singletonami, kontrolery są tworzone za każdym razem
 
 - ładowanie dużej liczby danych z tabel: można załadować dane do LocalStorage, podmiana contentu jak w mobilnych przy scrollu
 
