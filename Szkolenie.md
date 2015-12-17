@@ -500,6 +500,18 @@ call() - po przecinku
 
     `npm install -g bower`
 
+-- inicjalizacja bower'a
+
+    'bower init'
+
+-- instalacja jquery, boostrap, mustache (template'y)
+
+    `bower install jquery --save`
+
+    `bower install bootstrap--save`
+
+    `bower install mustache--save`
+
 
 ***
 
