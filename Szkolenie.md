@@ -351,38 +351,38 @@ repo:
 
     `https://github.com/landrzejewski/users-angular`
 
-- javascript: 
+### javascript: 
 
--- deklarujemy **każdą zmienną z użyciem 'var'**, bez tworzymy zmienne globale, ktorych unikamy (kolizje/nadpisywanie)
+- deklarujemy **każdą zmienną z użyciem 'var'**, bez tworzymy zmienne globale, ktorych unikamy (kolizje/nadpisywanie)
 
     `var a=5;`
 
--- nawiasy klamrowe nie wyznaczają zasięgu zmiennej
+- nawiasy klamrowe nie wyznaczają zasięgu zmiennej
 
     `function test(){`
         `b=4; // tworzymy zmienna lokalne, trzeba użyć 'var' (zmienna lokalna w zasiegu funkcji)`
     `}`
 
--- delete user.firstname - usuwamy klucz firstname, jezeli mamy 'var' nie mozna usunac wtedy
+- delete user.firstname - usuwamy klucz firstname, jezeli mamy 'var' nie mozna usunac wtedy
 
--- **deklarujemy zmienne na początku funkcji** - unikamy niespodzianej zw. z hoistingiem (undefined)
+- **deklarujemy zmienne na początku funkcji** - unikamy niespodzianej zw. z hoistingiem (undefined)
 
--- wyrażenie funkcyjne
+- wyrażenie funkcyjne
 
     `var fn = function();`
 
--- pętla: zmienna 'i' bez 'var' jest globalna, osiagalna poza funckja
+- pętla: zmienna 'i' bez 'var' jest globalna, osiagalna poza funckja
 
     `fun(){`
         `for(i=0; i<5;i++){`
         `}`
     `}`
 
--- implementcja obiektów jest traktowana jak **mapa**, obiekty sa mapa, mozemy tą mape dowolnie modyfikowac (zmieniac wertosci, referencje itp.)
+- implementcja obiektów jest traktowana jak **mapa**, obiekty sa mapa, mozemy tą mape dowolnie modyfikowac (zmieniac wertosci, referencje itp.)
 
--- dziedziczenie prototypowe - każdy obiekt ma prototyp(wzorzec), wspolny wzrorzec dla obiektów
+- dziedziczenie prototypowe - każdy obiekt ma prototyp(wzorzec), wspolny wzrorzec dla obiektów
 
--- `for( key **in** object;)` - służy tylko do przechodzenia po kluczach obiektów, nie gwarantuje kolejności iteracji
+- `for( key **in** object;)` - służy tylko do przechodzenia po kluczach obiektów, nie gwarantuje kolejności iteracji
 
 - Idea: dodajemy nowy projekt **Static Web**
 
@@ -423,7 +423,7 @@ repo:
 
 -- poza jakąkolwiek funkcją - this wskazuje na window()
 
-- jezeli jestesmy w funkcji ale nie ma obiektu - this wskazuje na window()
+-- jezeli jestesmy w funkcji ale nie ma obiektu - this wskazuje na window()
 
 
 -- w funkcji obiektu: this wskazuje na ten obiekt funkcji (jeżeli funkcja zagnieżdzona w funkcji to nie jest zawsze, zalezy od przegladarki)
@@ -448,11 +448,11 @@ repo:
      var account1 = new Account("4444");
 
      
-**new()** - w pamieci tworzony jest czysty obiekt, this wskazuje na ten obiekt (zostanie na niego przypisany), automatycznie zwracany jest this (return this)
+- **new()** - w pamieci tworzony jest czysty obiekt, this wskazuje na ten obiekt (zostanie na niego przypisany), automatycznie zwracany jest this (return this)
 
 zapomnienie o new() - działamy na **window()**, mamy globalne zmienne
 
-jak się bronić przed brakiem new():
+- jak się bronić przed brakiem new():
 
     `if(!(this instanceof Account)){`
 
@@ -495,21 +495,21 @@ call() - po przecinku
 
     `}`
 
-- bower - dodajemy zależności
+### bower - dodajemy zależności
 
--- dodajemy plik `.bowerrc` w glownym pliku projektu
+- dodajemy plik `.bowerrc` w glownym pliku projektu
 
--- instalacja nodejs w windows
+- instalacja nodejs w windows
 
--- instalacja bower
+- instalacja bower
 
     `npm install -g bower`
 
--- inicjalizacja bower'a
+- inicjalizacja bower'a
 
     'bower init'
 
--- instalacja jquery, boostrap, mustache (template'y)
+- instalacja jquery, boostrap, mustache (template'y)
 
     `bower install jquery --save`
 
@@ -518,7 +518,7 @@ call() - po przecinku
     `bower install mustache--save`
 
 
-- **AngularJS**
+### **AngularJS**
 
     `bower install jquery --save`
 
