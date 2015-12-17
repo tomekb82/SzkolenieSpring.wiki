@@ -379,7 +379,9 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
 -- `for( key **in** object;)` - służy tylko do przechodzenia po kluczach obiektów, nie gwarantuje kolejności iteracji
 
+- Idea: dodajemy nowy projekt **Static Web**
 
+    repo: `https://github.com/landrzejewski/Szkolenie`
 
 
 
