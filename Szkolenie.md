@@ -320,7 +320,9 @@ Podobno w javascript łatwiej to obsłużyć?
 - 2 poziomu budowania uprawnień: GRUPY i ROLE
 
 
-### **Spring Boot** - STANDARYZACJA, KONWENCJA nad KONFIGURACJĄ
+### **Spring Boot** 
+
+- STANDARYZACJA, KONWENCJA nad KONFIGURACJĄ
 
     `New->Project-->Spring Initializer`
 
