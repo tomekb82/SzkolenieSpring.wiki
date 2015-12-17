@@ -480,6 +480,11 @@ call() - po przecinku
 
 - w funkcji konstruujacej klasy potomnej w prototypie ustawiamy prototypna instancje obiektu konstrujacego klase bazowa
 
+- 2 sposoby dziedziczenia: 1) przez prototyp 2) przez mix'y (kopiowanie referencji do kluczy z jednego obiektu do drugiego)
+
+
+
+
 ***
 
 ## Dzień 5 
