@@ -408,10 +408,61 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
 - print - referencja do funkcji, print() - wywołanie funkcji
 
-
 - z idea: od razu odpalamy na serwerze aplikacji nie przez file://
 
-- Reactive: mieszanka obserwatora na strumieniu zdarzeń, wszystko jest strumieniem zdarzeń, nie czegos takiego jak stan aplikacji tylko przycisk bedzie reagował na to co sie dzieje (zdarzenia), pozwala osiagnac abtrackej czy wysylamy informacje synchronicznie czy asynchronicznie, czy polaczyc kilka asynchronicznych serwisów w jeden  serwis
+- **Reactive**: mieszanka obserwatora na strumieniu zdarzeń, wszystko jest strumieniem zdarzeń, nie ma czegos takiego jak stan aplikacji tylko przycisk bedzie reagował na to co sie dzieje (zdarzenia), pozwala osiagnac abstrakcje czy wysylamy informacje synchronicznie czy asynchronicznie, czy polaczyc kilka asynchronicznych serwisów w jeden  serwis
+
+- używamy tozsamowści **"==="**
+
+- **THIS**
+
+-- poza jakąkolwiek funkcją - this wskazuje na window()
+
+- jezeli jestesmy w funkcji ale nie ma obiektu - this wskazuje na window()
+
+
+-- w funkcji obiektu: this wskazuje na ten obiekt funkcji (jeżeli funkcja zagnieżdzona w funkcji to nie jest zawsze, zalezy od przegladarki)
+
+-- w funkcji konstruujacej - this wskazuje na tworzony obiekt
+
+
+- w js obiekty sa tablicami asocjacyjnymi
+
+- **delete **kasuje klucz a nie wartosc - jest blad, undefined tylko gdy usuniemy wartosc
+
+- **funkcje kontruujace** - jezeli chcemy dodac wiele obiektow danego typu, wowolana z **new()** jest konstruktorem
+
+    `function Account(number){`
+
+        `this.number = number;`
+
+        `this.balance = 0;`
+
+    `}`
+  
+     var account1 = new Account("4444");
+
+     
+**new()** - w pamieci tworzony jest czysty obiekt, this wskazuje na ten obiekt (zostanie na niego przypisany), automatycznie zwracany jest this (return this)
+
+zapomnienie o new() - działamy na **window()**, mamy globalne zmienne
+
+jak się bronić przed brakiem new():
+
+    `if(!(this instanceof Account)){`
+
+        `return new Account(number);`
+
+    `}`
+
+- **prototype** - dodajemy wspolny klucz do obiektu prototype, wydzielamy wspolne aspekty obiekty (forma dziedziczenia, mozna przykrywac)
+
+    `Account.prototype.deposit = function(funds)`
+
+- **call**, **apply** - umozliwia przebindowanie funkcji, określa w ramach jakiego kontekstu uruchamiamy, zmieniamy wskazanie this'a, wykorzystywane aby this wskazywal na obiekt który wywołał zdarzenie
+
+apply() - podajemy tablice
+call() - po przecinku 
 
 
 
