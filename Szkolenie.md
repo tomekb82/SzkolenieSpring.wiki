@@ -523,9 +523,12 @@ call() - po przecinku
 
     `bower install angular-route --save`
 
+-- do Single Page Applications, bez przeładowania stron
 
+-- automatyczne bindowanie, podział na moduły, działa wstrzykiwanie zależności, rozdzielenie logiki od widoków, 
+pozwala na rozszerzanie standardowego HTML'a (dyrektywy), 
 
--- 
+-- kontroler tylko ma wystawiac dane, serwis powinien wystawiac dane
 
 
 
