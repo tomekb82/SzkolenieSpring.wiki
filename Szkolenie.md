@@ -338,9 +338,40 @@ Idea skróty: Ctrl + TAB
 
 Można z poziomu Idei wygenerowac sobie plik .gitignore korzystajac z szablonow.
 
+- REST-API: best practices - zwracamy status 204 (No Content) zamiast 200 jezeli wszystko jest OK,
+podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem do utworzonego obiektu
+
 ***
 
-## Dzień 4 
+## Dzień 4 - Javascript
+
+
+- javascript: 
+
+-- deklarujemy **każdą zmienną z użyciem 'var'**, bez tworzymy zmienne globale, ktorych unikamy (kolizje/nadpisywanie)
+
+    `var a=5;`
+
+-- nawiasy klamrowe nie wyznaczają zasięgu zmiennej
+
+    `function test(){`
+        `b=4; // tworzymy zmienna lokalne, trzeba użyć 'var' (zmienna lokalna w zasiegu funkcji)`
+    `}`
+
+-- delete user.firstname - usuwamy klucz firstname, jezeli mamy 'var' nie mozna usunac wtedy
+
+-- **deklarujemy zmienne na początku funkcji** - unikamy niespodzianej zw. z hoistingiem (undefined)
+
+-- wyrażenie funkcyjne
+
+    `var fn = function();`
+
+-- pętla: zmienna 'i' bez 'var' jest globalna, osiagalna poza funckja
+
+    `fun(){`
+        `for(i=0; i<5;i++){`
+        `}`
+    `}`
 
 ***
 
