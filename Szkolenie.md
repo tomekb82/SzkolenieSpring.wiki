@@ -373,6 +373,18 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
         `}`
     `}`
 
+-- implementcja obiektów jest traktowana jak **mapa**, obiekty sa mapa, mozemy tą mape dowolnie modyfikowac (zmieniac wertosci, referencje itp.)
+
+-- dziedziczenie prototypowe - każdy obiekt ma prototyp(wzorzec), wspolny wzrorzec dla obiektów
+
+-- `for( key **in** object;)` - służy tylko do przechodzenia po kluczach obiektów, nie gwarantuje kolejności iteracji
+
+
+
+
+
+
+
 ***
 
 ## Dzień 5 
