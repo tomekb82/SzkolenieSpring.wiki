@@ -398,14 +398,24 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
     `<script src="test.js"></script> zamiast <script/>`
 
-    <script defer async> - nie mozna używać RAZEM tych dwóch rzeczy
+    `<script defer async>` - nie mozna używać RAZEM tych dwóch rzeczy
 
 **'defer'** - odwlekamy wykonanie body zanim js w head sie nie wykonaja, zapewnia wywolania kolejnosci i odwleczenie wywolania skryptu do momentu kiedy body zostanie przetworzone
 
 **'async'** - mówią ze skrypty od siebie nie zależą, skrypty moga zostać niezależnie załadowane, zapewnia pełną asynchroniczność przy ładowaniu skryptów
 
+- **'use strict';** - przegladarka zgłasza błedy/wyjatki, jezeli są bledy, nawet na poziomie IDE(idea) zglasza jezeli sa jakies bledy
 
-- 
+- print - referencja do funkcji, print() - wywołanie funkcji
+
+
+- z idea: od razu odpalamy na serwerze aplikacji nie przez file://
+
+- Reactive: mieszanka obserwatora na strumieniu zdarzeń, wszystko jest strumieniem zdarzeń, nie czegos takiego jak stan aplikacji tylko przycisk bedzie reagował na to co sie dzieje (zdarzenia), pozwala osiagnac abtrackej czy wysylamy informacje synchronicznie czy asynchronicznie, czy polaczyc kilka asynchronicznych serwisów w jeden  serwis
+
+
+
+
 
 
 
