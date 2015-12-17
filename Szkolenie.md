@@ -345,6 +345,11 @@ podczas wysyłania operacji POST zwracamy status CREATED(201) oraz URL z linkiem
 
 ## Dzień 4 - Javascript
 
+repo:  
+
+    `https://github.com/landrzejewski/Szkolenie` 
+
+    `https://github.com/landrzejewski/users-angular`
 
 - javascript: 
 
