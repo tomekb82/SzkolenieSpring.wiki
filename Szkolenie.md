@@ -631,6 +631,60 @@ repo:
 
     `service.get(...).then(function(response){...});`
 
+
+
+
+### dyrektywy
+
+- zalecane: element(E), atrybut(A)
+
+- funkcja link odpalana jest raz
+
+- na elemencie mozemy modyfikowac zachowanie elementu przez jquery
+
+- przykład dyrektywy do rysowania wykresu
+
+- **scope**: 
+
+    `ustawiony na true - tworzy niezalezny scope, nie mozna korzystac`
+
+    `izolowany - izolowana komunikacja z scope'ami nadrzednymi`
+
+      `'=' - chce dostac sie do parametrow scope'a, sięga do SCOPE`
+
+      `'@' - dostajemy sie do atrybutu, sięga do ATRYBUTU`
+
+- do rysowania wykresów używamy jquery (**$.plot**)
+
+
+- offline working: **Application Cache**(_depracated_) wrzucał cały content to cache (w manifescie definiujemy co chcemy cachowac, to przegladarka cacheuje i korzysta z tej wersji co w manifescie): **Service Worker** mają przejąć to role, ale nie wszystkie przegladarki to wspieraja (opieraja sie o promisy)
+
+### Meteor
+
+- framework SPA, integruje mongodb, node, sockety, mozna strone frontendowa tworzyc w AngularJS
+
+### GULP
+
+- instalacja gulp'a
+
+    `npm install -g gulp`
+
+- dodajemy jeszcze package.json
+
+    `npm init`
+
+    `npm install --save_dev gulp`
+
+    `npm install --save_dev gulp-concat`  //konkatencja/łączenie plików
+
+    `npm install --save_dev gulp-uglify`  //zaciemnianie i minifikacja kodu
+
+    `npm install --save_dev gulp-webserver`  //uruchomienie serwera
+
+- definiowanie zadań w gulpfile.js
+
+- dużo 
+
 ### reactive programming
 
 - www: **`http://reactivex.io/languages.html`**
@@ -711,56 +765,23 @@ repo:
     `});`
 
 
+- podpinamy strumien pod klikniecie guzika
 
+    `var refreshButton = document.querySelector('.refresh');`
 
+    `var refreshClickStream = Rx.Observable.fromEvent(refreshButton, 'click'); // strumien ze ktos kliknal przycisk`
 
-### dyrektywy
+    `// konwersja 2 strumienia w drugi, dodatkowo dawa poczatkowa wartosc przez startWith`
+    `var requestStream = refreshClickStream.map(function () {   // mapujemy/zamieniamy na randomowy adres URL, tym   strumieniem dajmey randomowy url`
+    `var randomOffset = Math.floor(Math.random() * 500);`
+    `return 'https://api.github.com/users?since=' + randomOffset;`
+    `}).startWith('https://api.github.com/users');`
 
-- zalecane: element(E), atrybut(A)
+    `// mapujemy na 3 strumien, konieczne mapowanie bo dostajemy strumien z API`
+    `var responseStream = requestStream.flatMap(function(url){`
+        `return Rx.Observable.fromPromise($.getJSON(url));`
+    `});`
 
-- funkcja link odpalana jest raz
-
-- na elemencie mozemy modyfikowac zachowanie elementu przez jquery
-
-- przykład dyrektywy do rysowania wykresu
-
-- **scope**: 
-
-    `ustawiony na true - tworzy niezalezny scope, nie mozna korzystac`
-
-    `izolowany - izolowana komunikacja z scope'ami nadrzednymi`
-
-      `'=' - chce dostac sie do parametrow scope'a, sięga do SCOPE`
-
-      `'@' - dostajemy sie do atrybutu, sięga do ATRYBUTU`
-
-- do rysowania wykresów używamy jquery (**$.plot**)
-
-
-- offline working: **Application Cache**(_depracated_) wrzucał cały content to cache (w manifescie definiujemy co chcemy cachowac, to przegladarka cacheuje i korzysta z tej wersji co w manifescie): **Service Worker** mają przejąć to role, ale nie wszystkie przegladarki to wspieraja (opieraja sie o promisy)
-
-### Meteor
-
-- framework SPA, integruje mongodb, node, sockety, mozna strone frontendowa tworzyc w AngularJS
-
-### GULP
-
-- instalacja gulp'a
-
-    `npm install -g gulp`
-
-- dodajemy jeszcze package.json
-
-    `npm init`
-
-    `npm install --save_dev gulp`
-
-    `npm install --save_dev gulp-concat`  //konkatencja/łączenie plików
-
-    `npm install --save_dev gulp-uglify`  //zaciemnianie i minifikacja kodu
-
-    `npm install --save_dev gulp-webserver`  //uruchomienie serwera
-
-- definiowanie zadań w gulpfile.js
-
-- dużo 
+    `responseStream.subscribe(function(response){`
+        `console.log(reponse);`
+    `});`
