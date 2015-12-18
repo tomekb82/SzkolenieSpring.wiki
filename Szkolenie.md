@@ -569,6 +569,8 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `mongod --dbpath "../../db"`
 
+### cześć serwerowa 
+
 - odpalamy serwer node dla czesci serwerowej
 
     `node www`
@@ -577,6 +579,8 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `localhost:3000`
 
+### cześć kliencka
+
 - odpalenie serwera dla czesci klienckiej
 
    `npm start`
@@ -584,3 +588,33 @@ jezeli serwer uzna ze jest zły to odrzuca
 - uruchomienie aplikacji
 
     `localhost:8000`
+
+- tłumaczenia: **$translateProvider**, dane trzyma w LocalStorage, tłumaczenia przechowywane w pliku json na serwerze
+
+- wykorzystanie tłumaczenia przez filtry
+
+    `{{ 'user' | translate | uppercase }}`
+
+- przez ControllerAs - tworzy namespace, zapisuje dane do konkretnego scope, nie jest on współdzielony
+
+- kontroler: zadaniem jest przygotowanie scope, nie ma logiki biznesowej (to realizuje serwisy)
+
+### cachowanie: 
+
+- serwis: **$cacheFactory**
+
+- pobieranie cache'a, mapy dla żądań http
+
+    `$cacheFactory.get('$http')`
+
+- przy odczycie danych z cache'e od razu rozwiązana, bo dane mamy przez
+
+    `$q.defer().resolve(cache[settings.url]);`
+
+- promises - na promisie robie **then()**, mozliwe wartosci: **success, fauilure, always**
+
+    `service.get(...).then(function(response){...});`
+
+
+
+
