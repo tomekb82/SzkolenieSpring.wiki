@@ -559,6 +559,8 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ## Dzień 5 
 
+- IDEA: mozna zainstalowac plugin aby debugowac node'a
+
 - Instalacja Mongodb:
 
     `https://www.mongodb.org`
@@ -567,10 +569,12 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `mongod --dbpath "../../db"`
 
-- odpalamy serwer node
+- odpalamy serwer node dla czesci serwerowej
 
     `node www`
 
 - uruchamiamy w przegladarce
 
     `localhost:3000`
+
+- odpalenie serwera dla czesci klienckiej
