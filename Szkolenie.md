@@ -643,6 +643,14 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - funkcja merge() moze scalic nam strumienie
 
+- mozna zakladac wiele obserwatorow na jednym strumieniu
+
+- umozliwia synchronizacje danych z roznych serwerow
+
+- izoluje klienta od synchronicznosci/asynchronicznosci serwera
+
+- jezeli mamy duzo requestow mozna przez Reactive konsolidowac wykonywanie danych w jeden strumien i na nim operujemy
+
 
 
 
