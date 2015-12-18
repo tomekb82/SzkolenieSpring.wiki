@@ -623,6 +623,16 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - przez promisy mamy sekwencyjne pobieranie (przez zagniezdzanie), przez reactive mamy zrównoleglenie operacji/ jednocześnie, asynchronicznie z wielu zdarzeń, które później są zbierane,scalane
 
+### dyrektywy
+
+- zalecane: element(E), atrybut(A)
+
+- funkcja link odpalana jest raz
+
+- na elemencie mozemy modyfikowac zachowanie elementu przez jquery
+
+- przykład dyrektywy do rysowania wykresu
+
 
 
 
