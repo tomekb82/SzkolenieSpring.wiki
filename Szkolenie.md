@@ -671,9 +671,9 @@ repo:
 
 - obserwator będzie wołał request przez jquery
 
-- przyklad mapowania (recznego jednego strumienia w drugi):
+- przyklad mapowania (recznego jednego strumienia w drugi): 2 strumienie 2 obserwatorow
 
-var requestStream = Rx.Observable.just('https://api.github.com/users');
+    `var requestStream = Rx.Observable.just('https://api.github.com/users');`
 
     `requestStream.subscribe(function(requestUrl){`
 
@@ -695,6 +695,23 @@ var requestStream = Rx.Observable.just('https://api.github.com/users');
     `})`
 
     `});`
+
+
+- lepiej do zmapowac, dostajemy strumien strumieni, a chcemy zwracac dane wiec musimy splaszyc mape (flatMap),
+1 obserwator, 1 strumien przechodzi w 2 strumien
+
+    `var requestStream = Rx.Observable.just('https://api.github.com/users');`
+
+    `var responseStrem = requestStream.flatMap(function(url){`
+        `return Rx.Observable.fromPromise($.getJSON(url));`
+    `});`
+
+    `responseStrem.subscribe(function(reposne){`
+        `console.log(response);`
+    `});`
+
+
+
 
 
 ### dyrektywy
