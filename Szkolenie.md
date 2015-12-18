@@ -891,6 +891,12 @@ my tylko konfigurujemy, Spring zalatwia wszystko za znas
 
 - po stronie klienta wysyłamy tylko żądania
 
+### Swagger
+
+- narzedzie czytajace dokumentacje API-REST'owego, pokazuje metody, przykladowe requesty, mozna rowniez testowa
+
+- automat robi to na podstawie adnotacji - generuje dokumentacje API-restowego
+
 
 
 
