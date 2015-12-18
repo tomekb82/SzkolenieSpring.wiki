@@ -571,8 +571,9 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 repo:
 
-`https://github.com/landrzejewski/users-angular`
+    `https://github.com/landrzejewski/users-angular`
 
+    `https://github.com/landrzejewski/Reactive.git`
 
 - IDEA: mozna zainstalowac plugin aby debugowac node'a
 
