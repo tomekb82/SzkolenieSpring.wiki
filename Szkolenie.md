@@ -522,6 +522,17 @@ call() - po przecinku
 
     `})();`
 
+dodatkowo mozna wyizlowac glebiej:
+
+    `(function (){`
+
+        `var local = 1;`
+
+        `Function("console.log(...)"); // inny zasieg, Function jest w innym miejscu, ograniczamy zasieg `
+
+    `})();`
+
+
 ### bower - dodajemy zależności
 
 - dodajemy plik `.bowerrc` w glownym pliku projektu
