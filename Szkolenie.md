@@ -578,3 +578,9 @@ jezeli serwer uzna ze jest zły to odrzuca
     `localhost:3000`
 
 - odpalenie serwera dla czesci klienckiej
+
+   `npm start`
+
+- uruchomienie aplikacji
+
+    `localhost:8000`
