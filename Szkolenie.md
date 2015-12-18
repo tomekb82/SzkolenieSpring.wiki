@@ -567,7 +567,7 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ***
 
-## Dzień 5 - gulp / reactive
+## Dzień 5 - angularjs/ gulp / reactive
 
 repo:
 
