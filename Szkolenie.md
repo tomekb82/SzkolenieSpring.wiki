@@ -657,6 +657,21 @@ repo:
 
 - jezeli mamy duzo requestow mozna przez Reactive konsolidowac wykonywanie danych w jeden strumien i na nim operujemy
 
+- **just()** - tworzymy strumien i od razu zapychamy danymi
+
+- **create()** - tworzy strumien, które pojawia sie na onNext()
+
+#### implementacja
+
+- tworzenie strumienia (w js):
+
+    `var requestStream = Rx.Observable.just('https://api.github.com/users');`
+
+- dodajemy obserwatora na strumieniu
+
+- obserwator będzie wołał request przez jquery
+
+
 ### dyrektywy
 
 - zalecane: element(E), atrybut(A)
