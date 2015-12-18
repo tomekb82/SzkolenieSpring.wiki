@@ -937,17 +937,29 @@ repo:
 `// Rendering ---------------------------------------------------`
 
 `function renderSuggestion(suggestedUser, selector) {`
+
     `var suggestionEl = document.querySelector(selector);`
+
     `if (suggestedUser === null) {`
+
         `suggestionEl.style.visibility = 'hidden';`
+
     `} else {`
+
         `suggestionEl.style.visibility = 'visible';`
+
         `var usernameEl = suggestionEl.querySelector('.username');`
+
         `usernameEl.href = suggestedUser.html_url;`
+
         `usernameEl.textContent = suggestedUser.login;`
+
         `var imgEl = suggestionEl.querySelector('img');`
+
         `imgEl.src = "";`
+
         `imgEl.src = suggestedUser.avatar_url;`
+
     `}`
 
 `}`
