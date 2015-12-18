@@ -658,6 +658,9 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `npm install -g gulp`
 
-- 
+- dodajemy jeszcze package.json
 
+    `npm init`
+
+    `npm install --save_dev gulp`
 
