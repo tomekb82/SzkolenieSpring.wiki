@@ -917,6 +917,15 @@ my tylko konfigurujemy, Spring zalatwia wszystko za znas
     - configure(): na poziomie metod i http
 
 
+### Bezstanowe systemy
+
+- są lepsze niż stanowe-> problemy ze skalowalnością(klastrowanie)
+
+- uwaga na cache'owanie
+
+
+    `landrzejewski@sages.com.pl`
+
 
 -----------------------------
 - pełny przykład 
