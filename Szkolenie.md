@@ -559,3 +559,18 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ## Dzień 5 
 
+- Instalacja Mongodb:
+
+    `https://www.mongodb.org`
+
+- ustawienie ścieżki w mongodb
+
+    `mongod --dbpath "../../db"`
+
+- odpalamy serwer node
+
+    `node www`
+
+- uruchamiamy w przegladarce
+
+    localhost:3000
