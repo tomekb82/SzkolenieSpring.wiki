@@ -854,6 +854,46 @@ repo:
 
     kontroller() ->emit() - powiadamia root scopy o czyms, a ten z kolei np.pozostale kontrolery
 
+### OAuth
+
+- url do serwera: **oauth/token**
+
+- parametry requesta uwierzytelniajacego
+
+    - grant_type: password
+
+    - client_id: identyfiaktor aplikacji
+
+    - username
+
+    - password
+
+
+- dostaje w odpowiedzi nastepujace parametry
+
+    - access_token
+ 
+    - token_type
+
+    - refresh_token
+
+
+- jezeli chcemy zmienic token - wysylamy **refresh_token** w żadaniu
+
+- przy kazdym requescie ustawiamy **HEADER**
+
+    - token ustawiamy w headerze, nie ciasteczkach - jest dzieki temu bezpieczniejsze
+
+    - pod kluczem Authorization ustawiamy wartosc: <typ tokena> <access_token>
+
+- **Spring Security** - zawiera moduł do **OAuth**, tokeny są przechowywane w bazie danych lub roznych miejscach,
+my tylko konfigurujemy, Spring zalatwia wszystko za znas
+
+- po stronie klienta wysyłamy tylko żądania
+
+
+
+
 
 -----------------------------
 - pełny przykład 
