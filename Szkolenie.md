@@ -801,3 +801,23 @@ repo:
         `console.log(reponse);`
 
     `});`
+
+
+
+
+### XA datasource
+
+- realizacja transakcji rozproszonych
+
+- _1 transakcja_ i mamy _2 rozne enity manager_ to wstrzykujac je mamy obsluge rozproszonych pod warunkiem ze nasz dostawca obsluguje XA JTA; mamy 1 Transaction managera ale rozne enity managery zgodnosc z JTA XA wystarczy, każdy EM ma dostęp do różnych baz danych, Data Source trzeba skonfugurowac jako XA, jezeli cos nie tak z obydwu baz tranaskcje są wycofywane
+
+? czy na dwóch Transaction managerach to zadziała - do sprawdzenia ???
+
+- serwer **Atomikos **- serwer dedykowany do transakcji JTA, koorrdynuje czy wszystko poszlo ok na wszystkich bazach danych czy nie, ten serwer to koordynuje
+
+- jezeli potrzebujemy współpracy w wieloma bazami danych
+
+- musimy miec zgodność z Java Transaction API
+
+- definiujemy XA datasource
+
