@@ -668,4 +668,5 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `npm install --save_dev gulp-uglify`  //zaciemnianie i minifikacja kodu
 
+    `npm install --save_dev gulp-webserver`  //uruchomienie serwera
 
