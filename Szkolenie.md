@@ -898,6 +898,23 @@ my tylko konfigurujemy, Spring zalatwia wszystko za znas
 - automat robi to na podstawie adnotacji - generuje dokumentacje API-restowego
 
 
+### JavaConfig
+
+- konfiguracja **DispatcherServlet**
+
+- jezeli kilka **ViewResolverow **- ustawiamy Order (koljnosc ladowania)
+
+- **messageSource()** - musi sie tak nazywac (!), nie mozna tego zmienic
+
+- @Import - mozna importowc rozne pliki konfiguracyjne, zbiera kilka w jeden (mozna tez innym sposobem przez WebCongigInitializer)
+
+- Security: 
+
+    - ustawiamy providera na jdbc/ldap,
+
+    - **login()**: uwaga na zapetlenie formularza logowania, trzeba dac permitAll()
+
+    - configure(): na poziomie metod i http
 
 
 
