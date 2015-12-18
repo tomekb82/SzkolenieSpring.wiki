@@ -567,7 +567,12 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ***
 
-## Dzień 5 
+## Dzień 5 - gulp / reactive
+
+repo:
+
+`https://github.com/landrzejewski/users-angular`
+
 
 - IDEA: mozna zainstalowac plugin aby debugowac node'a
 
@@ -650,10 +655,6 @@ jezeli serwer uzna ze jest zły to odrzuca
 - izoluje klienta od synchronicznosci/asynchronicznosci serwera
 
 - jezeli mamy duzo requestow mozna przez Reactive konsolidowac wykonywanie danych w jeden strumien i na nim operujemy
-
-
-
-
 
 ### dyrektywy
 
