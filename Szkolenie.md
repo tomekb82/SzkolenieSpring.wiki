@@ -188,6 +188,13 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - **MongoDB** - użycie: 1)przechowywanie indeksów pełnotekstowych (dobra integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model)
 
+- Redis - wykorzystywany  do przechowywania danych w cache, wykorzystywane do synchronizacji statusów użytkownikow, wspiera klastrowanie
+
+- neo4j - dla skomplikowanych relacji (bez JOIN'ów), szybkie przejscia po drzewku
+
+- MongoDB - dla schematów zmiennych
+
+
 ***
 
 ## Dzień 3 - Spring Data
@@ -620,11 +627,25 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ### reactive programming
 
+- www: **`http://reactivex.io/languages.html`**
+
 - mogę generować wiele zdarzen jednoczesnie i je obserwowac
 
 - przez promisy mamy sekwencyjne pobieranie (przez zagniezdzanie), przez reactive mamy zrównoleglenie operacji/ jednocześnie, asynchronicznie z wielu zdarzeń, które później są zbierane,scalane
 
 - mozemy reagowac na wiele zdarzen
+
+- wszystko traktujemy na strumień, na strumień mozemy nakładać funkcje (filtry, map), strumien płynie dalej, możemy po drodze zmieniać działanie przez wprowadzenie tych funkcji modyfikujacych strumien
+
+- na tych strumieniach mozna zakładać obserwatorow (połączenie promise'a z obserwatorem)
+
+- obiekt moze generowac strumien dowolnie dlugo, zdarzen moze byc nieskonczenie wiele, strumien jest nieskonczony w odroznieniu do promisy(bedacej jednorozowa), strumien jest nieskonczony
+
+- funkcja merge() moze scalic nam strumienie
+
+
+
+
 
 ### dyrektywy
 
@@ -675,3 +696,4 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - definiowanie zadań w gulpfile.js
 
+- dużo 
