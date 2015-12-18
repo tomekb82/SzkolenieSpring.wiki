@@ -615,13 +615,13 @@ jezeli serwer uzna ze jest zły to odrzuca
 
     `service.get(...).then(function(response){...});`
 
-
-
 ### reactive programming
 
 - mogę generować wiele zdarzen jednoczesnie i je obserwowac
 
 - przez promisy mamy sekwencyjne pobieranie (przez zagniezdzanie), przez reactive mamy zrównoleglenie operacji/ jednocześnie, asynchronicznie z wielu zdarzeń, które później są zbierane,scalane
+
+- mozemy reagowac na wiele zdarzen
 
 ### dyrektywy
 
@@ -633,7 +633,7 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - przykład dyrektywy do rysowania wykresu
 
-- scope: 
+- **scope**: 
 
     `ustawiony na true - tworzy niezalezny scope, nie mozna korzystac`
 
@@ -642,4 +642,7 @@ jezeli serwer uzna ze jest zły to odrzuca
       `'=' - chce dostac sie do parametrow scope'a, sięga do SCOPE`
 
       `'@' - dostajemy sie do atrybutu, sięga do ATRYBUTU`
+
+- do rysowania wykresów używamy jquery (**$.plot**)
+
 
