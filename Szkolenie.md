@@ -769,13 +769,15 @@ repo:
 
     `var refreshButton = document.querySelector('.refresh');`
 
-    `strumien ze ktos kliknal przycisk`
+
+    `//strumien ze ktos kliknal przycisk`
 
     `var refreshClickStream = Rx.Observable.fromEvent(refreshButton, 'click');  `
 
+
     `// konwersja 2 strumienia w drugi, dodatkowo dawa poczatkowa wartosc przez startWith`
 
-    `mapujemy/zamieniamy na randomowy adres URL, tym  strumieniem dajmey randomowy url`
+    `//mapujemy/zamieniamy na randomowy adres URL, tym  strumieniem dajmey randomowy url`
 
     `var requestStream = refreshClickStream.map(function () {    `
 
@@ -784,6 +786,7 @@ repo:
     `return 'https://api.github.com/users?since=' + randomOffset;`
 
     `}).startWith('https://api.github.com/users');`
+
 
     `// mapujemy na 3 strumien, konieczne mapowanie bo dostajemy strumien z API`
 
