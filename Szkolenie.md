@@ -274,6 +274,9 @@ UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wyg
 
 - jezeli cos trzeba dociagnac mozna dodac w konwerterach/mapperach adnotacje Transactional w metodzie
 
+### REST API
+
+- dobre praktyki www: **http://www.restapitutorial.com/**
 
 - **REST Console**/ **Postman**
 
@@ -669,4 +672,6 @@ jezeli serwer uzna ze jest zły to odrzuca
     `npm install --save_dev gulp-uglify`  //zaciemnianie i minifikacja kodu
 
     `npm install --save_dev gulp-webserver`  //uruchomienie serwera
+
+- definiowanie zadań w gulpfile.js
 
