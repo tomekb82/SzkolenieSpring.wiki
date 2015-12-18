@@ -715,7 +715,7 @@ repo:
 
 - **create()** - tworzy strumien, które pojawia sie na onNext()
 
-#### implementacja
+#### - implementacja
 
 - tworzenie strumienia (w js):
 
