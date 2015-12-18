@@ -646,3 +646,18 @@ jezeli serwer uzna ze jest zły to odrzuca
 - do rysowania wykresów używamy jquery (**$.plot**)
 
 
+- offline working: **Application Cache**(_depracated_) wrzucał cały content to cache (w manifescie definiujemy co chcemy cachowac, to przegladarka cacheuje i korzysta z tej wersji co w manifescie): **Service Worker** mają przejąć to role, ale nie wszystkie przegladarki to wspieraja (opieraja sie o promisy)
+
+### Meteor
+
+- framework SPA, integruje mongodb, node, sockety, mozna strone frontendowa tworzyc w AngularJS
+
+### GULP
+
+- instalacja gulp'a
+
+    `npm install -g gulp`
+
+- 
+
+
