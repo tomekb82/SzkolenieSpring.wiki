@@ -635,11 +635,11 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - scope: 
 
-    ustawiony na true - tworzy niezalezny scope, nie mozna korzystac
+    `ustawiony na true - tworzy niezalezny scope, nie mozna korzystac`
 
-    izolowany - izolowana komunikacja z scope'ami nadrzednymi
+    `izolowany - izolowana komunikacja z scope'ami nadrzednymi`
 
-      '=' - chce dostac sie do parametrow scope'a, sięga do SCOPE
+      `'=' - chce dostac sie do parametrow scope'a, sięga do SCOPE`
 
-      '@' - dostajemy sie do atrybutu, sięga do ATRYBUTU
+      `'@' - dostajemy sie do atrybutu, sięga do ATRYBUTU`
 
