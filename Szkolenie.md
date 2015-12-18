@@ -813,7 +813,7 @@ repo:
 
 ? czy na dwóch Transaction managerach to zadziała - do sprawdzenia ???
 
-- serwer **Atomikos **- serwer dedykowany do transakcji JTA, koorrdynuje czy wszystko poszlo ok na wszystkich bazach danych czy nie, ten serwer to koordynuje
+- serwer **Atomikos** - serwer dedykowany do transakcji JTA, koorrdynuje czy wszystko poszlo ok na wszystkich bazach danych czy nie, ten serwer to koordynuje
 
 - jezeli potrzebujemy współpracy w wieloma bazami danych
 
