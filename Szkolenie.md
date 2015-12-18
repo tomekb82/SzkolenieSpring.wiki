@@ -589,11 +589,13 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ## Dzień 5 - angularjs/ gulp / reactive programming
 
-repo:
+- repo:
 
-    `https://github.com/landrzejewski/users-angular`
+    - https://github.com/landrzejewski/users-angular
 
-    `https://github.com/landrzejewski/Reactive.git`
+    - https://github.com/landrzejewski/Reactive.git
+
+    - https://github.com/tomekb82/ReactiveProgramming
 
 - IDEA: mozna zainstalowac plugin aby debugowac node'a
 
