@@ -617,4 +617,12 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 
 
+### reactive programming
+
+- mogę generować wiele zdarzen jednoczesnie i je obserwowac
+
+- przez promisy mamy sekwencyjne pobieranie (przez zagniezdzanie), przez reactive mamy zrównoleglenie operacji/ jednocześnie, asynchronicznie z wielu zdarzeń, które później są zbierane,scalane
+
+
+
 
