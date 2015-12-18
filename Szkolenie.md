@@ -514,6 +514,14 @@ call() - po przecinku
 
     `}`
 
+- jak używać eval(): w ten sposob ograniczamy zasieg
+
+    `(function (){`
+
+        `eval(...);`
+
+    `})();`
+
 ### bower - dodajemy zależności
 
 - dodajemy plik `.bowerrc` w glownym pliku projektu
@@ -567,7 +575,7 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 ***
 
-## Dzień 5 - angularjs/ gulp / reactive
+## Dzień 5 - angularjs/ gulp / reactive programming
 
 repo:
 
@@ -839,4 +847,9 @@ repo:
     root() -> broadcast() - moze poinformowac rozne kontrolery o jakims zdarzenia, na kazdym scopie tego kontrolera trzeba ustawic on() na nasluchuwanie
 
     kontroller() ->emit() - powiadamia root scopy o czyms, a ten z kolei np.pozostale kontrolery
+
+
+
+
+
 
