@@ -805,6 +805,10 @@ repo:
 
 
 
+
+
+
+
 ### XA datasource
 
 - realizacja transakcji rozproszonych
@@ -820,4 +824,19 @@ repo:
 - musimy miec zgodność z Java Transaction API
 
 - definiujemy XA datasource
+
+### Zdarzenia w AngularJS
+
+- przesyłanie wiadomości miedzy scopeami
+
+    emit() - emituje do gory
+    broadcast()  -emituje w dol
+
+- Zdarzenia - obsługa zdarzeń na zasadzie obserwatora
+
+- on() - typ zdarzenia na ktorym nasluchujemy
+
+    root() -> broadcast() - moze poinformowac rozne kontrolery o jakims zdarzenia, na kazdym scopie tego kontrolera trzeba ustawic on() na nasluchuwanie
+
+    kontroller() ->emit() - powiadamia root scopy o czyms, a ten z kolei np.pozostale kontrolery
 
