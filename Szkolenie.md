@@ -633,6 +633,13 @@ jezeli serwer uzna ze jest zły to odrzuca
 
 - przykład dyrektywy do rysowania wykresu
 
+- scope: 
 
+    ustawiony na true - tworzy niezalezny scope, nie mozna korzystac
 
+    izolowany - izolowana komunikacja z scope'ami nadrzednymi
+
+      '=' - chce dostac sie do parametrow scope'a, sięga do SCOPE
+
+      '@' - dostajemy sie do atrybutu, sięga do ATRYBUTU
 
