@@ -131,7 +131,15 @@ Spring tworzy ten plik w locie
 
     `</property>`
 
-- Silniki bazy danych **ORM**: **Oracle TopLink** (open source: **Eclipse Link**), **Hibernate**, **Apache iBatis**, **JDO** (Java Data Objects), 
+- Silniki bazy danych **ORM**: 
+
+    - **Oracle TopLink** (open source: **Eclipse Link**), 
+
+    - **Hibernate**, 
+
+    - **Apache iBatis**, 
+
+    - **JDO** (Java Data Objects), 
 
 - Hiberanate-JPA vs Hibernate-sessionFactory: wolniej działają zapytania w JPA niż na session-factory, jest dedkowany most dla JPA który zwalnia, wbudowany na session jest szybszy, Spring Data działa tylko dla JPA (!), 
 
@@ -144,9 +152,11 @@ Spring tworzy ten plik w locie
 
 - stosujmy ORM, aktualnie rzadko ORM powoduje problemy, który nie dałoby się rozwiazać (napisanie query w inny sposób, second level cache, zmiana modelu - adnotacje)
 
-- zapytania JPA: JPQL JPA Query Language, Criteria API, SQL (Nativie SQL, specyficzne funkcje nieimplementowane w JPQL, można czasami sporo przyspieszyc np.pobranie dwóch kolumn, nie wszystkich z tabeli - można oczywiście użyć tutaj JPQL z nowym obiektem/wrapperem agregujecym np.tylko te dwie kolumny)
+- zapytania JPA: 
 
-- Naming Query - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
+    - JPQL JPA Query Language, Criteria API, SQL (Nativie SQL, specyficzne funkcje nieimplementowane w JPQL, można czasami sporo przyspieszyc np.pobranie dwóch kolumn, nie wszystkich z tabeli - można oczywiście użyć tutaj JPQL z nowym obiektem/wrapperem agregujecym np.tylko te dwie kolumny)
+
+    - Naming Query - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
 JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania aplikacji, weryfikowana jest poprawnosc SQL przy startowaniu aplikacji czy nie ma błędu składniowego(zaleta)
 
 - jezeli klucz ma wartosc NULL (lub 0) - oznacza to nowy obiekt, jezeli klucz istnieje obiekt istnieje, mozna wykonac update
@@ -155,11 +165,13 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - zalecane uzywanie automatycznie generowanych identyfikatorow
 
-- generacja kluczy SEQUENCE: niebezpieczeństwo istnienia tych samych kluczy przy własnej implementacji, lepiej generować z poziomu entity menagera, wykorzystywane przy wielokrotnym wstawianiu elementów do bazy danych
+- generacja kluczy SEQUENCE: 
 
-- normalnie SEQUENCE - generuje sekwencje id dla każdej tabeli
+    - niebezpieczeństwo istnienia tych samych kluczy przy własnej implementacji, lepiej generować z poziomu entity menagera, wykorzystywane przy wielokrotnym wstawianiu elementów do bazy danych
 
-- SEQUENCE.AUTO - wtedy SEQUENCE jeden dla wszystkich tabel
+    - normalnie SEQUENCE - generuje sekwencje id dla każdej tabeli
+
+    - SEQUENCE.AUTO - wtedy SEQUENCE jeden dla wszystkich tabel
 
 - OneToOne - nie działa Lazy
 
@@ -185,16 +197,14 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
 - **Cache** : używać produkcyjnie **EHCache**- wspiera klastrowanie (można korzystać z tego samego cache' na różnych stacjach roboczych, bez dostępu do bazy danych bezpośrednio, przyspiesza dostep do danych które sa pobierane bezposrednio z cache)
 
-- bazy nierelacyjne: **MongoDB**(dokumentacyjna), **Neo4J**(grafowa: node'y i relacje), **Redis**(para klucz-wartość)
+- bazy nierelacyjne: 
 
-- **MongoDB** - użycie: 1)przechowywanie indeksów pełnotekstowych (dobra integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model)
+    - **MongoDB**(dokumentacyjna) - użycie: 1)przechowywanie indeksów pełnotekstowych (dobra integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model), dla schematów zmiennych
 
-- Redis - wykorzystywany  do przechowywania danych w cache, wykorzystywane do synchronizacji statusów użytkownikow, wspiera klastrowanie
+    - **Redis**(para klucz-wartość)
+- wykorzystywany  do przechowywania danych w cache, wykorzystywane do synchronizacji statusów użytkownikow, wspiera klastrowanie
 
-- neo4j - dla skomplikowanych relacji (bez JOIN'ów), szybkie przejscia po drzewku
-
-- MongoDB - dla schematów zmiennych
-
+    - **Neo4j**(grafowa: node'y i relacje) - dla skomplikowanych relacji (bez JOIN'ów), szybkie przejscia po drzewku
 
 ***
 
@@ -238,7 +248,13 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - nie można dodawać aspektów do PÓL, tylko do metod
 
-- inna możliwość niż proxowanie: 1)w procesie kompilacj (trzeba miec specjalny kompilator) 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
+- inna możliwość niż proxowanie: 
+
+    - 1)w procesie kompilacj (trzeba miec specjalny kompilator) 
+
+    - 2) przez classloader(podczas ładowania klas, wymaga specjalnego classloadera), 
+
+    - 3) przez CGLIB (wymaga tylko CGLIB'a w classpath)
 
 3) rozwiązanie jest najlepsze
 
@@ -266,7 +282,7 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
     2. File->New->Project->Maven-> Dodaj artefakt mvn-spring-data podając nazwe pakietu i numer wersji
 
-   3. Dodaj dodatkowe property: package
+    3. Dodaj dodatkowe property: package
 
 - uruchomienie serwera **Tomcat** z idei: 
 
@@ -274,11 +290,11 @@ po podpieciu bazki DERBY można używać podpowiadanie metod w DAO dla Spring Da
 
 - **DTO**  - używamy modelu DTO, uproszczonego modelu, aby mial w strukturze splaszczonej wystawiony uproszczony model, API powinno byc stale (po zmianie modelu)
 
-- Model Mapper: www: _modelmapper.org_ - konwersja automatyczna
+    - Model Mapper: www: _modelmapper.org_ - konwersja automatyczna
 
-UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wygodnie jest stworzyc sobie fabryke (wazne aby bylo to bezpieczne dla watkow)
+    UWAGA: tylko raz tworzymy ModelMapper, nie tworzymy kilka razy tego obiektu, wygodnie jest stworzyc sobie fabryke (wazne aby bylo to bezpieczne dla watkow)
 
-- Orika - tworzymy mapper, zapisany w fabryce i korzystamy juz z obiektu z fabryki, bedzie szybszy od wszystkich innych (np.Model Mapper)
+    - Orika - tworzymy mapper, zapisany w fabryce i korzystamy juz z obiektu z fabryki, bedzie szybszy od wszystkich innych (np.Model Mapper)
 
 - jezeli cos trzeba dociagnac mozna dodac w konwerterach/mapperach adnotacje Transactional w metodzie
 
