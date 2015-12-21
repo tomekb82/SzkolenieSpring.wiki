@@ -13,9 +13,9 @@
 
 - należy używać Springowego **REST** zamiast Jersey, bo jest pełne wsparcie
 
-- **OAuth** - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac
+- **OAuth** - narzędzia do zabezpieczania (security) z wykorzystaniem tokenów, dane użytkownika trzymamy w tokenie, dane mozemy cache'owac, wykorzystywany jest specjalny handshake
 
-- **Terrakota** - umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale traktujemy jako jeden JVM
+- **Terrakota** - umożliwia klastrowanie JVM'ów, odpalanie wątków na różnych na róznych maszynach, ale są one traktowane jako jeden JVM
  
 - Apache Hadoop - dobra integracja ze Spring
 
@@ -23,24 +23,24 @@
 
 - **jBPM** - dla systemów WorkFlow, alternatywa dla WebFlow, dane są persystowane, różne role, różny czas wykonania
 
-- usługi: contract first(zaczynamy od xmli, lepsze podejscie), service first
+- usługi: contract first(zaczynamy od xmli), lepsze podejscie service first
 
 - **Spring Batch** : przetwarzanie danych w trybie wsadowym (ETL), inicjalizowanie danych jakimis danymi z 1 do 2 systemu, dane wyciagane z bazy danych lub pliku (txt, xml),
 możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, txt)
 
-- **Spring Integration** - umożliwia uproszczone wsparcie, lepiej używać Camel'a
+- **Spring Integration** - umożliwia uproszczone wsparcie, lepiej używać **Camel'a**
 
 - Spring Worflow - do rozbudowy, Activity lepiej używać
 
-- odchodzi się od obiektów sesyjnych - jest problem z klastrowaniem, replikacją sesji, teraz replikacja sesji to nie jest problem
+- odchodzi się od _obiektów sesyjnych_ - jest problem z klastrowaniem, replikacją sesji, teraz replikacja sesji to nie jest problem
 
-- profilowanie, wczesniej przez konfigurcyjne descryptory w xml, ale np. zapis propertiesów w bazie danych, zapisywane w sesji podczas logowania uzytkownika, przeładowywane automatycznie, bez restartu aplikacji
+- **profilowanie **-  wczesniej przez konfigurcyjne descryptory w xml, ale np. zapis propertiesów w bazie danych, zapisywane w sesji podczas logowania uzytkownika, przeładowywane automatycznie, bez restartu aplikacji
 
 - projekt: mamy master pom.xml oraz podrzędne
 
-- SVN vs GIT: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
+- **SVN vs GIT**: w gicie mamy kopie repozytorium, lokalna kopia repozytorium, zaletą gita jest szybkie przełaczanie miedzy branch'ami
 
-- **git** stach/unstach - schowek w git
+    - **git** stach/unstach - schowek w git
 
 - adnotacja component scan automatycznie dodaje annottion-config
 
@@ -52,13 +52,17 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
     `private String city;`
 
-- preferowane dodawanie adnotacji @Autowired w seeterach a nie konstruktorach, bo za dużo zmiennych dodajemy
+- preferowane dodawanie adnotacji @Autowired w seterach, a nie konstruktorach, bo za dużo zmiennych dodajemy
 
 - dodawanie kolejnych plikow konfiguracyjnych xml w kontekscie przez:
 
     `<import resource="" />`
 
-- dodawanie obiektów specjalnych: implementacja **BeanPostProcessor**() (metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
+- dodawanie obiektów specjalnych: 
+
+    - implementacja **BeanPostProcessor**() 
+
+        - metody postProcessBeforeInitialization()/postProcessAfterInitialization mają zwracać Object bo inaczej nie dodamy do kontekstu springa)
 
 - **jvisualvm** - narzedzie do monitorowania JVM - minitorowanie CPU, stos, dodawanie MBeanów - trzeba dodać Plugin
 
@@ -78,9 +82,9 @@ możliwość zrównloleglenia na kilka watków, wiele konektorów (excel,xml, tx
 
 - python: 
 
-http://workshop-python.readthedocs.org/en/latest/
+    http://workshop-python.readthedocs.org/en/latest/
 
-http://www.infoq.com/presentations/dynamic-static-typing
+    http://www.infoq.com/presentations/dynamic-static-typing
 
 - jeżeli ze schemy (plik konfiguracyjny xml) usuniemy końcówkę z wersja, będzie korzystał z najnowszej
 
@@ -160,9 +164,13 @@ Spring tworzy ten plik w locie
 
 - zapytania JPA: 
 
-    - JPQL JPA Query Language, Criteria API, SQL (Nativie SQL, specyficzne funkcje nieimplementowane w JPQL, można czasami sporo przyspieszyc np.pobranie dwóch kolumn, nie wszystkich z tabeli - można oczywiście użyć tutaj JPQL z nowym obiektem/wrapperem agregujecym np.tylko te dwie kolumny)
+    - **JPQL**(JPA Query Language), 
 
-    - Naming Query - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
+    - **Criteria API**, 
+
+    - SQL (**Nativie SQL**, specyficzne funkcje nieimplementowane w JPQL, można czasami sporo przyspieszyc np.pobranie dwóch kolumn, nie wszystkich z tabeli - można oczywiście użyć tutaj JPQL z nowym obiektem/wrapperem agregujecym np.tylko te dwie kolumny)
+
+- **Naming Query** - zapytania w meta-danych, zapytania bedą sie szybciej wykonywac bo zapytania są juz przygotowane,
 JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania aplikacji, weryfikowana jest poprawnosc SQL przy startowaniu aplikacji czy nie ma błędu składniowego(zaleta)
 
 - jezeli klucz ma wartosc NULL (lub 0) - oznacza to nowy obiekt, jezeli klucz istnieje obiekt istnieje, mozna wykonac update
