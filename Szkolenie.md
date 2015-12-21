@@ -99,7 +99,13 @@ Spring tworzy ten plik w locie
 
 - nie ustawiac typu bazy danych w **Entity Managerze** - konsola JPA w Idea ma z tym problemy
 
-- bazy embedded: **Derby** (działa też w inny trybach: server, pełni funkcjonalna), **H2**(polecana, pozwala na wyszikwanie pełnotekstowe), **HSQL**(ma journale - trzyma informacje w pamieci, bezpieczne, baza przy zamykaniu moze zapisywac dane w journalu, dane pliku trafiaja to pliku *.sql i dane moga byc wykorzystywane jako dane wsadowe)  
+- bazy embedded: 
+
+    - **Derby** (działa też w inny trybach: server, pełni funkcjonalna), 
+
+    - **H2**(polecana, pozwala na wyszikwanie pełnotekstowe), 
+
+    - **HSQL**(ma journale - trzyma informacje w pamieci, bezpieczne, baza przy zamykaniu moze zapisywac dane w journalu, dane pliku trafiaja to pliku *.sql i dane moga byc wykorzystywane jako dane wsadowe)  
 
 - polecany PostgreSQL od MySQL
 
@@ -201,8 +207,7 @@ JPQL nie musi juz tego robić, zapytania są przygotowane podczas startowania ap
 
     - **MongoDB**(dokumentacyjna) - użycie: 1)przechowywanie indeksów pełnotekstowych (dobra integracja z lucene/solr) 2) polisy ubezpieczeniowe (różny, zmienny model), dla schematów zmiennych
 
-    - **Redis**(para klucz-wartość)
-- wykorzystywany  do przechowywania danych w cache, wykorzystywane do synchronizacji statusów użytkownikow, wspiera klastrowanie
+    - **Redis**(para klucz-wartość) - wykorzystywany  do przechowywania danych w cache, wykorzystywane do synchronizacji statusów użytkownikow, wspiera klastrowanie
 
     - **Neo4j**(grafowa: node'y i relacje) - dla skomplikowanych relacji (bez JOIN'ów), szybkie przejscia po drzewku
 
